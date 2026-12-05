@@ -973,7 +973,7 @@ a {
   font-size: 11px;
   color: #71819a;
 }
-.category-form input, .edit-form input, .edit-form textarea, .edit-form select, .danger {
+.category-form input, .danger {
   color: #cf7d7d;
 }
 .user-cell {
@@ -1381,37 +1381,6 @@ a {
   font-size: 11px;
   color: #8e9db3;
   line-height: 1.8;
-}
-.edit-form {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-.edit-form>label, .form-row>label {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  font-size: 11px;
-  color: #68809f;
-  font-weight: 500;
-}
-.edit-form label>span {
-  color: #d48787;
-  display: contents;
-}
-.edit-form textarea {
-  resize: vertical;
-}
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-.form-actions {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
-  margin-top: 12px;
 }
 .danger-button {
   color: #c76969;
