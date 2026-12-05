@@ -127,27 +127,27 @@
 			</div>
 
 			<!-- Bộ lọc & Tìm kiếm -->
-			<div class="filter-panel">
+			<div class="d-flex align-items-center gap-3 p-3 border rounded-3 bg-white shadow-sm flex-wrap">
 				<form action="../books/index.php" method="get"
-					class="search-field">
-					<i class="bi bi-search"></i> <input type="text" name="keyword"
+					class="input-group flex-grow-1">
+					<span class="input-group-text"><i class="bi bi-search"></i></span> <input class="form-control" type="text" name="keyword"
 						aria-label="Tìm sách"
 						placeholder="Tìm theo tên sách hoặc tác giả..."
 						value="[PLACEHOLDER: fn:escapeXml(keyword)]" />
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword]" -->
 						<a href="../books/index.php"
 							aria-label="Xóa tìm kiếm"
-							style="color: #8a96a8; display: inline-flex;"> <i
+							class="btn btn-outline-secondary"> <i
 							class="bi bi-x"></i>
 						</a>
 					
 				</form>
 
-				<div class="filter-divider"></div>
+				<div class="d-none d-md-block border-start align-self-stretch"></div>
 
 				<form action="../books/index.php" method="get"
-					class="select-field">
-					<i class="bi bi-funnel"></i> <input type="text" name="category"
+					class="input-group flex-grow-1">
+					<span class="input-group-text"><i class="bi bi-funnel"></i></span> <input class="form-control" type="text" name="category"
 						aria-label="Lọc theo danh mục"
 						placeholder="Lọc theo thể loại (Enter)..."
 						value="[PLACEHOLDER: fn:escapeXml(selectedCat)]" />
