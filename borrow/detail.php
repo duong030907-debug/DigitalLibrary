@@ -19,7 +19,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -67,35 +67,35 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <a
 					href="../borrow/history.php">Lịch
 					sử</a> <span>/</span> <span>Phiếu mượn #[PLACEHOLDER: record.id]</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">THÔNG TIN MƯỢN TRẢ</div>
 					<h1>Chi tiết phiếu mượn #[PLACEHOLDER: record.id]</h1>
 					<p>Thông tin chi tiết về lượt mượn sách và trạng thái hoàn trả.</p>
 				</div>
 				<a href="../borrow/history.php"
-					class="button secondary"> <i class="bi bi-arrow-left"></i> Quay
+					class="btn btn-outline-secondary"> <i class="bi bi-arrow-left"></i> Quay
 					lại lịch sử
 				</a>
 			</div>
 
-			<section class="profile-panel panel">
+			<section class="profile-panel card p-4">
 				<h2>
 					[PLACEHOLDER: record.book.title]
 				</h2>
@@ -174,7 +174,7 @@
 				<div
 					style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
 					<a href="../borrow/history.php"
-						class="button secondary"> <i class="bi bi-arrow-left"></i>
+						class="btn btn-outline-secondary"> <i class="bi bi-arrow-left"></i>
 						Quay lại
 					</a>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: record.fineAmount --> 0 and not record.finePaid]">
@@ -182,7 +182,7 @@
 							action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/pay-fine/[PLACEHOLDER: record.id]"
 							method="post" style="margin: 0;"
 							onsubmit="return confirm('Xác nhận thanh toán tiền phạt?')">
-							<button type="submit" class="button soft">
+							<button type="submit" class="btn btn-light text-primary">
 								<i class="bi bi-cash-coin"></i> Thanh toán phạt
 							</button>
 						</form>
@@ -192,7 +192,7 @@
 							action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: record.id]"
 							method="post" style="margin: 0;"
 							onsubmit="return confirm('Xác nhận trả sách?')">
-							<button type="submit" class="button primary">
+							<button type="submit" class="btn btn-primary">
 								<i class="bi bi-check-lg"></i> Xác nhận trả sách
 							</button>
 						</form>
@@ -201,7 +201,7 @@
 			</section>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
