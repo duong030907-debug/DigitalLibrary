@@ -149,7 +149,7 @@
 						</div>
 					</div>
 					<div class="admin-two-col" style="margin-top: 18px">
-						<div class="admin-panel">
+						<div class="card p-3">
 							<h3>Việc cần xử lý</h3>
 							<p>
 								<a href="../admin/borrows/index.php">[PLACEHOLDER: fn:length(activeRecords)]
@@ -168,7 +168,7 @@
 									tài liệu số</a>
 							</p>
 						</div>
-						<div class="admin-panel">
+						<div class="card p-3">
 							<h3>Truy cập nhanh</h3>
 							<div class="admin-actions" style="justify-content: flex-start">
 								<a class="btn btn-primary"
