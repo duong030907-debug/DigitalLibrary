@@ -17,13 +17,13 @@
 </head>
 <body>
 	<div class="min-vh-100 d-flex flex-column">
-		<header class="header">
-			<div class="nav-container">
-				<a class="brand" href="books/index.php">Thư
+		<header class="bg-white border-bottom position-relative py-3">
+			<div class="container-fluid d-flex align-items-center gap-4 px-4">
+				<a class="d-flex align-items-center gap-2 text-decoration-none text-nowrap fw-bold text-primary-emphasis" href="books/index.php">Thư
 					Viện Sách</a>
 				<nav class="main-nav">
-					<a class="nav-link" href="books/index.php">Sách</a><a
-						class="nav-link"
+					<a class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary" href="books/index.php">Sách</a><a
+						class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary"
 						href="documents/index.php">Tài liệu
 						số</a>
 				</nav>
