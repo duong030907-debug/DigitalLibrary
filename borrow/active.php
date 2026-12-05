@@ -94,7 +94,7 @@
 				</a>
 			</div>
 
-			<div class="notice">
+			<div class="alert alert-primary d-flex align-items-center gap-2 mb-4">
 				<i class="bi bi-info-circle"></i> <span> Đang có <strong>[PLACEHOLDER: fn:length(records)]
 						cuốn sách</strong> trong danh sách đang mượn. Thời gian mượn tiêu chuẩn là
 					14 ngày.
