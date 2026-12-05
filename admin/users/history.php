@@ -20,7 +20,7 @@
 	href="../../public/css/style.css?v=20261129-admin-layout">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../../books/index.php"><span
@@ -68,9 +68,9 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
@@ -106,13 +106,13 @@
 				</div>
 			</aside>
 			<div class="admin-content">
-				<div class="breadcrumb">
+				<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 					<i class="bi bi-house-door"></i> <span>/</span> <a
 						href="../../admin/users/index.php">Người
 						dùng</a> <span>/</span> <span>Lịch sử người dùng</span>
 				</div>
 
-				<div class="page-heading">
+				<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 					<div>
 						<div class="eyebrow">HÀNH TRÌNH TRI THỨC</div>
 						<h1>
@@ -125,7 +125,7 @@
 						</p>
 					</div>
 					<a href="../../admin/users/index.php"
-						class="button secondary"> <i class="bi bi-arrow-left"></i>
+						class="btn btn-outline-secondary"> <i class="bi bi-arrow-left"></i>
 						Quay lại
 					</a>
 				</div>
@@ -191,7 +191,7 @@
 				
 
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty records]" -->
-					<div class="empty-state panel">
+					<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4">
 						<i class="bi bi-clock-history"></i>
 						<h3>Người dùng này chưa có lịch sử mượn</h3>
 						<p>Các lượt mượn sách của thành viên sẽ hiển thị tại đây.</p>
@@ -200,7 +200,7 @@
 			</div>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
