@@ -132,7 +132,7 @@
 						</div>
 						<div class="admin-actions"><span class="pill [PLACEHOLDER: overdueCount gt 0 ? 'red' : 'green']">[PLACEHOLDER: overdueCount] quá hạn</span><a class="btn btn-primary" href="form.php">Tạo phiếu mượn</a></div>
 					</div>
-					<div class="admin-panel admin-table-wrap">
+					<div class="card p-3 admin-table-wrap">
 						<h3>Phiếu đang mượn / quá hạn</h3>
 						<table>
 							<thead>
@@ -181,7 +181,7 @@
 							</tbody>
 						</table>
 					</div>
-					<div class="admin-panel admin-table-wrap" style="margin-top: 16px">
+					<div class="card p-3 admin-table-wrap" style="margin-top: 16px">
 						<h3>Lịch sử mượn trả và tiền phạt</h3>
 						<table>
 							<thead>
