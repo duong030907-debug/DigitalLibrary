@@ -69,7 +69,7 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../../auth/login.php"
-								class="btn btn-light text-primary">Đăng nhập</a>
+								class="btn btn-light text-primary">!Đăng nhập</a>
 							<a href="../../auth/register.php"
 								class="btn btn-primary">Đăng ký</a>
 						
