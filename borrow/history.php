@@ -16,7 +16,7 @@
 <link rel="stylesheet"
 	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet"
-	href="[PLACEHOLDER: pageContext.request.contextPath]/static/app.css">
+	href="/public/css/style.css">
 </head>
 <body>
 	<div class="app">
@@ -192,6 +192,6 @@
 			<span class="footer-year">© 2026 Thư Viện Sách</span>
 		</footer>
 	</div>
-	<script src="[PLACEHOLDER: pageContext.request.contextPath]/static/app.js"></script>
+	<script src="/public/js/scripts.js"></script>
 </body>
 </html>
