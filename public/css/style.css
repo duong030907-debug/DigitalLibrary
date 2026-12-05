@@ -321,7 +321,7 @@ a {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg, #00000008, transparent 3%, #ffffff0b 4%,
- transparent 5%, transparent 95%, #00000004);
+    transparent 5%, transparent 95%, #00000004);
   pointer-events: none;
 }
 .cover-top {
@@ -621,9 +621,6 @@ a {
   background: white;
   border: 1px solid var(--border);
   border-radius: 10px;
-  overflow: hidden;
-}
-.table-panel {
   overflow: auto;
 }
 .table-panel .table-title {
@@ -946,7 +943,7 @@ a {
   gap: 14px;
   border-bottom: 1px solid #edf0f6;
   background: repeating-linear-gradient(to top, transparent 0, transparent 48px,
- #eff2f7 49px, transparent 50px);
+    #eff2f7 49px, transparent 50px);
 }
 .bar-column {
   flex: 1;
@@ -1273,7 +1270,7 @@ a {
   display: flex;
   margin-bottom: 18px;
 }
-@media ( max-width :1150px) {
+@media (max-width: 1150px) {
 
   .summary-stat {
     min-width: 105px;
@@ -1286,7 +1283,7 @@ a {
   }
 
 }
-@media ( max-width :850px) {
+@media (max-width: 850px) {
 
   .books-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1304,7 +1301,7 @@ a {
   }
 
 }
-@media ( max-width :650px) {
+@media (max-width: 650px) {
 
   .main-nav {
     display: none;
@@ -1350,7 +1347,7 @@ a {
   padding: 9px 13px;
   border-radius: 8px;
   text-decoration: none;
-  color: var(--text);
+  color: var(--bs-body-color);
   font-size: 13px;
   font-weight: 600;
 }
@@ -1446,7 +1443,7 @@ a {
   text-align: center;
   color: var(--muted);
 }
-@media ( max-width :850px) {
+@media (max-width: 850px) {
 
   .admin-two-col {
     grid-template-columns: 1fr;
@@ -1459,7 +1456,7 @@ a {
   }
 
 }
-@media ( max-width :520px) {
+@media (max-width: 520px) {
 
   .admin-kpis {
     grid-template-columns: 1fr 1fr;
@@ -1597,7 +1594,7 @@ a {
   color: #8793a5;
   margin-top: 5px;
 }
-@media ( max-width :900px) {
+@media (max-width: 900px) {
 
   .admin-shell {
     grid-template-columns: 190px minmax(0, 1fr);
@@ -1609,7 +1606,7 @@ a {
   }
 
 }
-@media ( max-width :680px) {
+@media (max-width: 680px) {
 
   .admin-shell {
     display: block;
