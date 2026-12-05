@@ -64,6 +64,7 @@
 
 		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<span>Thư Viện Sách · © 2026</span>
+			<p class="mb-0">Nhóm: Dương, Minh Hiếu, Khang</p>
 		</footer>
 	</div>
 	<script src="public/js/scripts.js"></script>
