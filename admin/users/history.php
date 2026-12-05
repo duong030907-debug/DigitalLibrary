@@ -21,42 +21,42 @@
 </head>
 <body>
 	<div class="min-vh-100 d-flex flex-column">
-		<header class="header">
-			<div class="nav-container">
-				<a class="brand" href="../../books/index.php"><span
+		<header class="bg-white border-bottom position-relative py-3">
+			<div class="container-fluid d-flex align-items-center gap-4 px-4">
+				<a class="d-flex align-items-center gap-2 text-decoration-none text-nowrap fw-bold text-primary-emphasis" href="../../books/index.php"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
-						Viện<span class="brand-light"> Sách</span>
+						Viện<span class="fw-normal"> Sách</span>
 				</span></a>
-				<button class="mobile-toggle" type="button"
+				<button class="btn btn-outline-secondary d-lg-none" type="button"
 					aria-label="Mở điều hướng" onclick="toggleMobileNav()">
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="../../books/index.php" class="nav-link"><i
+					<a href="../../books/index.php" class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary"><i
 						class="bi bi-journals"></i>Sách</a><a
 						href="../../documents/index.php"
-						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
+						class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 						<a href="../../borrow/active.php"
-							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
+							class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
 						<a href="../../borrow/history.php"
-							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
+							class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary"><i class="bi bi-clock-history"></i>Lịch sử</a>
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
 							<a href="../../admin/dashboard.php"
-								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
+								class="nav-link d-flex align-items-center gap-2 px-3 py-2 rounded-2 small fw-medium text-secondary"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
 						
 					
 				</nav>
-				<div class="account dropdown">
+				<div class="ms-auto d-flex align-items-center gap-2 dropdown">
 					<!-- PLACEHOLDER: choose -->
 						<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
-							<button type="button" class="account-button"
+							<button type="button" class="btn btn-link d-flex align-items-center gap-2 p-0 text-decoration-none text-dark"
 								onclick="toggleDropdown('accountDropdown', event)">
 								<span class="avatar" aria-hidden="true"><i class="bi bi-person-fill"></i></span><span
-									class="account-info"><strong>[PLACEHOLDER: sessionScope.currentUser.fullName]</strong><small>[PLACEHOLDER: sessionScope.currentUser.role]</small></span><i
+									class="d-flex flex-column text-start"><strong>[PLACEHOLDER: sessionScope.currentUser.fullName]</strong><small>[PLACEHOLDER: sessionScope.currentUser.role]</small></span><i
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
