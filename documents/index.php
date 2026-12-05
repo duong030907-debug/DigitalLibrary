@@ -98,14 +98,14 @@
 				
 			</div>
 
-			<div class="filter-panel">
-				<label class="search-field"> <i class="bi bi-search"></i> <input
+			<div class="d-flex align-items-center gap-3 p-3 border rounded-3 bg-white shadow-sm flex-wrap">
+				<label class="input-group flex-grow-1"> <span class="input-group-text"><i class="bi bi-search"></i></span> <input class="form-control"
 					type="text" id="docSearchInput" oninput="filterDocuments()"
 					placeholder="Tìm kiếm tài liệu theo tiêu đề hoặc tác giả..."
 					aria-label="Tìm tài liệu" />
 				</label>
-				<div class="filter-divider"></div>
-				<label class="select-field"> <i class="bi bi-folder"></i> <select
+				<div class="d-none d-md-block border-start align-self-stretch"></div>
+				<label class="input-group flex-grow-1"> <span class="input-group-text"><i class="bi bi-folder"></i></span> <select class="form-select"
 					id="docTypeSelect" onchange="filterDocuments()"
 					aria-label="Loại tài liệu">
 						<option value="">Tất cả danh mục</option>
