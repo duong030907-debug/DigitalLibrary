@@ -130,10 +130,7 @@
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
 			</div>
-			<p>
-				Created by <strong>Ngô Đức Hải</strong><span
-					class="footer-separator"> · </span>24211TT2856
-			</p>
+			<p class="mb-0">Nhóm: Dương, Minh Hiếu, Khang</p>
 			<span class="footer-year">© 2026 Thư Viện Sách</span>
 		</footer>
 	</div>
