@@ -105,46 +105,46 @@
 					</div>
 
 					
-					<form action="[PLACEHOLDER: action]" method="post" class="edit-form">
-						<label> Tiêu đề <span>*</span> <input type="text"
+					<form action="[PLACEHOLDER: action]" method="post" class="d-flex flex-column gap-3">
+						<label class="d-flex flex-column gap-2 small"> Tiêu đề <span>*</span> <input class="form-control" type="text"
 							name="title" required value="[PLACEHOLDER: fn:escapeXml(book.title)]"
 							placeholder="Nhập tên sách" />
-						</label> <label> Tác giả <span>*</span> <input type="text"
+						</label> <label class="d-flex flex-column gap-2 small"> Tác giả <span>*</span> <input class="form-control" type="text"
 							name="author" required value="[PLACEHOLDER: fn:escapeXml(book.author)]"
 							placeholder="Nhập tên tác giả" />
 						</label>
 
-						<div class="form-row">
-							<label> Thể loại / Danh mục <input type="text"
+						<div class="row row-cols-1 row-cols-md-2 g-3">
+							<label class="d-flex flex-column gap-2 small"> Thể loại / Danh mục <input class="form-control" type="text"
 								name="category" value="[PLACEHOLDER: fn:escapeXml(book.category)]"
 								placeholder="Văn học, Kỹ năng sống, CNTT..." />
-							</label> <label> Số lượng bản <span>*</span> <input type="number"
+							</label> <label class="d-flex flex-column gap-2 small"> Số lượng bản <span>*</span> <input class="form-control" type="number"
 								name="totalCopies" required min="1"
 								value="[PLACEHOLDER: empty book.totalCopies ? 1 : book.totalCopies]" />
 							</label>
 						</div>
 
-						<label> Đường dẫn ảnh bìa <input type="url" name="imagePath"
+						<label class="d-flex flex-column gap-2 small"> Đường dẫn ảnh bìa <input class="form-control" type="url" name="imagePath"
 							value="[PLACEHOLDER: fn:escapeXml(book.imagePath)]"
 							placeholder="https://example.com/book-cover.jpg" />
 							<small class="field-help">Để trống để sử dụng bìa mặc định hiển thị tên sách và tác giả.</small>
 						</label>
 
-						<div class="form-row">
-							<label> Nhà xuất bản <input type="text" name="publisher"
+						<div class="row row-cols-1 row-cols-md-2 g-3">
+							<label class="d-flex flex-column gap-2 small"> Nhà xuất bản <input class="form-control" type="text" name="publisher"
 								value="[PLACEHOLDER: fn:escapeXml(book.publisher)]"
 								placeholder="NXB Trẻ, NXB Tri Thức..." />
-							</label> <label> Năm xuất bản <input type="number"
+							</label> <label class="d-flex flex-column gap-2 small"> Năm xuất bản <input class="form-control" type="number"
 								name="publishYear" value="[PLACEHOLDER: book.publishYear]"
 								placeholder="2026" />
 							</label>
 						</div>
 
-						<label> Mô tả <textarea name="description" rows="4"
+						<label class="d-flex flex-column gap-2 small"> Mô tả <textarea class="form-control" name="description" rows="4"
 								placeholder="Giới thiệu ngắn về cuốn sách...">[PLACEHOLDER: book.description]</textarea>
 						</label>
 
-						<div class="form-actions">
+						<div class="d-flex justify-content-end gap-2 mt-3">
 							<a href="../books/index.php"
 								class="btn btn-outline-secondary">Hủy</a>
 							<button type="submit" class="btn btn-primary">
@@ -191,9 +191,9 @@
 
 						<form
 							action="[PLACEHOLDER: pageContext.request.contextPath]/books/[PLACEHOLDER: book.id]/cover"
-							method="post" enctype="multipart/form-data" class="edit-form">
-							<label class="upload-field"> <i class="bi bi-image"></i>
-								<span>Chọn file ảnh bìa mới</span> <input type="file"
+							method="post" enctype="multipart/form-data" class="d-flex flex-column gap-3">
+							<label class="upload-field d-flex flex-column gap-2 small"> <i class="bi bi-image"></i>
+								<span>Chọn file ảnh bìa mới</span> <input class="form-control" type="file"
 								name="file" accept="image/*" required /> <small>Định
 									dạng JPG, PNG, WEBP</small>
 							</label>
