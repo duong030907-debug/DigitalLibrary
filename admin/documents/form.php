@@ -21,7 +21,7 @@
 	href="../../public/css/style.css?v=20261129-admin-layout">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../../books/index.php"><span
@@ -69,9 +69,9 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
@@ -121,11 +121,11 @@
 					</div>
 					<span class="pill blue"><i class="bi bi-shield-check"></i> [PLACEHOLDER: account.role]</span>
 				</div>
-				<section class="admin-section"><div class="admin-section-head"><div><div class="eyebrow">TÀI NGUYÊN SỐ</div><h2>[PLACEHOLDER: empty editDocument ? 'Upload tài liệu mới' : 'Sửa tài liệu']</h2></div><a class="button secondary" href="../../admin/documents/index.php">Quay lại danh sách</a></div><div class="admin-panel" style="max-width:900px"><!-- PLACEHOLDER: choose --><!-- PLACEHOLDER: whentest="[PLACEHOLDER: not empty editDocument]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/[PLACEHOLDER: editDocument.id]/update" method="post" enctype="multipart/form-data" class="edit-form"><label>Tiêu đề *<input name="title" required value="[PLACEHOLDER: fn:escapeXml(editDocument.title)]" /></label><div class="form-row"><label>Tác giả<input name="author" value="[PLACEHOLDER: fn:escapeXml(editDocument.author)]" /></label><label>Loại tài liệu<select name="documentType"><option value="TEXTBOOK" [PLACEHOLDER: editDocument.documentType eq 'TEXTBOOK' ? 'selected' : '']>Giáo trình</option><option value="THESIS" [PLACEHOLDER: editDocument.documentType eq 'THESIS' ? 'selected' : '']>Luận văn / Báo cáo</option><option value="OTHER" [PLACEHOLDER: editDocument.documentType eq 'OTHER' ? 'selected' : '']>Khác</option></select></label></div><label>Mô tả<textarea name="description" rows="3">[PLACEHOLDER: editDocument.description]</textarea></label><label>Thay file (không bắt buộc)<input type="file" name="file" accept=".pdf,.doc,.docx" /><small>Để trống để giữ file hiện tại: [PLACEHOLDER: editDocument.fileName]</small></label><button class="button primary" type="submit">Lưu tài liệu</button></form><!-- PLACEHOLDER: otherwise --><form action="[PLACEHOLDER: pageContext.request.contextPath]/documents/upload" method="post" enctype="multipart/form-data" class="edit-form"><label>File tài liệu *<input type="file" name="file" accept=".pdf,.doc,.docx" required /><small>PDF, DOC, DOCX — tối đa 50 MB</small></label><label>Tiêu đề *<input name="title" required placeholder="Tên tài liệu" /></label><div class="form-row"><label>Tác giả<input name="author" /></label><label>Loại tài liệu<select name="documentType"><option value="TEXTBOOK">Giáo trình</option><option value="THESIS">Luận văn / Báo cáo</option><option value="OTHER">Khác</option></select></label></div><label>Mô tả<textarea name="description" rows="3"></textarea></label><button class="button primary" type="submit"><i class="bi bi-cloud-upload"></i> Upload tài liệu</button></form></div></section>
+				<section class="admin-section"><div class="admin-section-head"><div><div class="eyebrow">TÀI NGUYÊN SỐ</div><h2>[PLACEHOLDER: empty editDocument ? 'Upload tài liệu mới' : 'Sửa tài liệu']</h2></div><a class="btn btn-outline-secondary" href="../../admin/documents/index.php">Quay lại danh sách</a></div><div class="admin-panel" style="max-width:900px"><!-- PLACEHOLDER: choose --><!-- PLACEHOLDER: whentest="[PLACEHOLDER: not empty editDocument]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/[PLACEHOLDER: editDocument.id]/update" method="post" enctype="multipart/form-data" class="edit-form"><label>Tiêu đề *<input name="title" required value="[PLACEHOLDER: fn:escapeXml(editDocument.title)]" /></label><div class="form-row"><label>Tác giả<input name="author" value="[PLACEHOLDER: fn:escapeXml(editDocument.author)]" /></label><label>Loại tài liệu<select name="documentType"><option value="TEXTBOOK" [PLACEHOLDER: editDocument.documentType eq 'TEXTBOOK' ? 'selected' : '']>Giáo trình</option><option value="THESIS" [PLACEHOLDER: editDocument.documentType eq 'THESIS' ? 'selected' : '']>Luận văn / Báo cáo</option><option value="OTHER" [PLACEHOLDER: editDocument.documentType eq 'OTHER' ? 'selected' : '']>Khác</option></select></label></div><label>Mô tả<textarea name="description" rows="3">[PLACEHOLDER: editDocument.description]</textarea></label><label>Thay file (không bắt buộc)<input type="file" name="file" accept=".pdf,.doc,.docx" /><small>Để trống để giữ file hiện tại: [PLACEHOLDER: editDocument.fileName]</small></label><button class="btn btn-primary" type="submit">Lưu tài liệu</button></form><!-- PLACEHOLDER: otherwise --><form action="[PLACEHOLDER: pageContext.request.contextPath]/documents/upload" method="post" enctype="multipart/form-data" class="edit-form"><label>File tài liệu *<input type="file" name="file" accept=".pdf,.doc,.docx" required /><small>PDF, DOC, DOCX — tối đa 50 MB</small></label><label>Tiêu đề *<input name="title" required placeholder="Tên tài liệu" /></label><div class="form-row"><label>Tác giả<input name="author" /></label><label>Loại tài liệu<select name="documentType"><option value="TEXTBOOK">Giáo trình</option><option value="THESIS">Luận văn / Báo cáo</option><option value="OTHER">Khác</option></select></label></div><label>Mô tả<textarea name="description" rows="3"></textarea></label><button class="btn btn-primary" type="submit"><i class="bi bi-cloud-upload"></i> Upload tài liệu</button></form></div></section>
 			</div>
 			</div>
 		</main>
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
