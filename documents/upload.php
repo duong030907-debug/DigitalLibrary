@@ -18,7 +18,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -66,35 +66,35 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <a
 					href="../documents/index.php">Tài liệu số</a>
 				<span>/</span> <span>Upload tài liệu</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">THƯ VIỆN TRỰC TUYẾN</div>
 					<h1>Upload tài liệu số</h1>
 					<p>Chia sẻ tài nguyên học tập và nghiên cứu với cộng đồng.</p>
 				</div>
 				<a href="../documents/index.php"
-					class="button secondary"> <i class="bi bi-arrow-left"></i> Quay
+					class="btn btn-outline-secondary"> <i class="bi bi-arrow-left"></i> Quay
 					lại danh sách
 				</a>
 			</div>
 
-			<section class="panel" style="max-width: 620px; margin: 0 auto;">
+			<section class="card p-4" style="max-width: 620px; margin: 0 auto;">
 				<div class="modal-heading">
 					<span class="eyebrow">THÔNG TIN TÀI LIỆU</span>
 					<h2>Tải tệp tài liệu mới lên hệ thống</h2>
@@ -131,8 +131,8 @@
 
 					<div class="form-actions">
 						<a href="../documents/index.php"
-							class="button secondary">Hủy</a>
-						<button type="submit" class="button primary">
+							class="btn btn-outline-secondary">Hủy</a>
+						<button type="submit" class="btn btn-primary">
 							<i class="bi bi-cloud-arrow-up"></i> Lưu tài liệu
 						</button>
 					</div>
@@ -140,7 +140,7 @@
 			</section>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
