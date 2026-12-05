@@ -94,7 +94,7 @@
 					<p>Tìm cuốn sách tiếp theo, mở ra những chân trời tri thức mới.</p>
 				</div>
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()]" -->
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books/add"
+					<a href="form.php"
 						class="button primary"> <i class="bi bi-plus-lg"></i> Thêm
 						sách
 					</a>
@@ -155,7 +155,7 @@
 				<div class="filter-divider"></div>
 
 				<a
-					href="[PLACEHOLDER: pageContext.request.contextPath]/books?availableOnly=[PLACEHOLDER: availableOnly ? 'false' : 'true']"
+					href="index.php?availableOnly=[PLACEHOLDER: availableOnly ? 'false' : 'true']"
 					class="availability-toggle [PLACEHOLDER: availableOnly ? 'selected' : '']">
 					<span class="toggle-track"> <span></span>
 				</span> Chỉ hiện sách còn bản
@@ -272,7 +272,7 @@
 										
 										<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()]" -->
 											<a
-												href="[PLACEHOLDER: pageContext.request.contextPath]/books/edit/[PLACEHOLDER: book.id]"
+												href="form.php?id=[PLACEHOLDER: book.id]"
 												class="icon-button" title="Chỉnh sửa sách"> <i
 												class="bi bi-pencil"></i>
 											</a>

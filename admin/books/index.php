@@ -119,7 +119,7 @@
 						<p>Quản lý danh mục sách trong thư viện.</p>
 					</div>
 					<div class="admin-actions">
-						<a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books/new"><i class="bi bi-plus-lg"></i> Thêm sách</a>
+						<a class="button primary" href="form.php"><i class="bi bi-plus-lg"></i> Thêm sách</a>
 						<span class="pill blue"><i class="bi bi-shield-check"></i> [PLACEHOLDER: account.role]</span>
 					</div>
 				</div>
@@ -144,7 +144,7 @@
 										<td>[PLACEHOLDER: empty b.category ? 'Chưa phân loại' : b.category]</td>
 										<td>[PLACEHOLDER: b.availableCopies]/[PLACEHOLDER: b.totalCopies]</td>
 										<td class="align-right"><div class="admin-actions">
-											<a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books/[PLACEHOLDER: b.id]/edit">Sửa</a>
+											<a class="text-button" href="form.php?id=[PLACEHOLDER: b.id]">Sửa</a>
 											<form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/books/[PLACEHOLDER: b.id]/delete" method="post" onsubmit="return confirm('Xóa sách này?')"><button class="icon-button danger" type="submit" title="Xóa"><i class="bi bi-trash"></i></button></form>
 										</div></td>
 									</tr>

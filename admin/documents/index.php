@@ -128,7 +128,7 @@
 						</div>
 						<span class="pill blue">[PLACEHOLDER: fn:length(documents)] tài liệu</span>
 					</div>
-							<div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/new">Upload tài liệu</a></div><div class="admin-panel admin-table-wrap">
+							<div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="form.php">Upload tài liệu</a></div><div class="admin-panel admin-table-wrap">
 							<h3>Tài liệu đã đăng</h3>
 							<table>
 								<thead>
@@ -150,7 +150,7 @@
 											<td>[PLACEHOLDER: d.downloadCount]</td>
 											<td><div class="admin-actions">
 													<a class="text-button"
-														href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/[PLACEHOLDER: d.id]/edit">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/documents/download/[PLACEHOLDER: d.id]"
+														href="form.php?id=[PLACEHOLDER: d.id]">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/documents/download/[PLACEHOLDER: d.id]"
 														target="_blank">Mở</a>
 													<form method="post"
 														action="[PLACEHOLDER: pageContext.request.contextPath]/documents/delete/[PLACEHOLDER: d.id]"

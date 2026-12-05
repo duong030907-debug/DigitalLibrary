@@ -131,7 +131,7 @@
 						</div>
 						<span class="pill blue">[PLACEHOLDER: fn:length(users)] tài khoản</span>
 					</div>
-					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin]" --><div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users/new">Tạo tài khoản</a></div><div class="admin-panel admin-table-wrap">
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin]" --><div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="form.php">Tạo tài khoản</a></div><div class="admin-panel admin-table-wrap">
 						<table>
 							<thead>
 								<tr>
@@ -156,7 +156,7 @@
 										<td><span class="pill [PLACEHOLDER: u.active ? 'green' : 'gray']">[PLACEHOLDER: u.active ? 'Hoạt động' : 'Đã khóa']</span></td>
 										<td class="align-right"><div class="admin-actions">
 												<a class="text-button"
-													href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users/[PLACEHOLDER: u.id]/edit">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users/[PLACEHOLDER: u.id]/history">Lịch
+													href="form.php?id=[PLACEHOLDER: u.id]">Sửa</a><a class="text-button" href="history.php?id=[PLACEHOLDER: u.id]">Lịch
 													sử</a>
 												<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin and u.role eq 'STUDENT']" -->
 													<form method="post"

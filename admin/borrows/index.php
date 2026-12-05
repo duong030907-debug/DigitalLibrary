@@ -129,7 +129,7 @@
 							<p>Danh sách phiếu đang mở, quá hạn và toàn bộ lịch sử mượn
 								trả.</p>
 						</div>
-						<div class="admin-actions"><span class="pill [PLACEHOLDER: overdueCount gt 0 ? 'red' : 'green']">[PLACEHOLDER: overdueCount] quá hạn</span><a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/new">Tạo phiếu mượn</a></div>
+						<div class="admin-actions"><span class="pill [PLACEHOLDER: overdueCount gt 0 ? 'red' : 'green']">[PLACEHOLDER: overdueCount] quá hạn</span><a class="button primary" href="form.php">Tạo phiếu mượn</a></div>
 					</div>
 					<div class="admin-panel admin-table-wrap">
 						<h3>Phiếu đang mượn / quá hạn</h3>
@@ -163,7 +163,7 @@
 												
 											</td>
 										<td class="align-right"><form
-												action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/delete" method="post"><button class="icon-button danger" type="submit" title="Xóa phiếu"><i class="bi bi-trash"></i></button></form><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/edit">Sửa</a><form action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: r.id]"
+												action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/delete" method="post"><button class="icon-button danger" type="submit" title="Xóa phiếu"><i class="bi bi-trash"></i></button></form><a class="text-button" href="form.php?id=[PLACEHOLDER: r.id]">Sửa</a><form action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: r.id]"
 												method="post"
 												onsubmit="return confirm('Xác nhận đã nhận lại sách?')">
 												<button class="button primary" type="submit">Xác
@@ -227,7 +227,7 @@
 												
 											
 											<!-- PLACEHOLDER: iftest="[PLACEHOLDER: r.fineAmount le 0]" -->—</td>
-										<td><!-- PLACEHOLDER: iftest="[PLACEHOLDER: r.status eq 'ACTIVE']" -->[PLACEHOLDER: '']<a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/edit">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/detail/[PLACEHOLDER: r.id]">Xem</a><form style="display:inline" method="post" action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/delete"><button class="text-button danger" type="submit">Xóa</button></form>
+										<td><!-- PLACEHOLDER: iftest="[PLACEHOLDER: r.status eq 'ACTIVE']" -->[PLACEHOLDER: '']<a class="text-button" href="form.php?id=[PLACEHOLDER: r.id]">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/detail/[PLACEHOLDER: r.id]">Xem</a><form style="display:inline" method="post" action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/delete"><button class="text-button danger" type="submit">Xóa</button></form>
 										<!-- PLACEHOLDER: iftest="[PLACEHOLDER: r.fineAmount gt 0 and not r.finePaid]" -->
 												<form style="display: inline" method="post"
 													action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/pay-fine/[PLACEHOLDER: r.id]">
