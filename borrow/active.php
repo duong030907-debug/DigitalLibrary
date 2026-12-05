@@ -19,7 +19,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -67,29 +67,29 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Đang
 					mượn</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">GÓC ĐỌC CỦA BẠN</div>
 					<h1>Sách đang mượn</h1>
 					<p>Tiếp tục hành trình đọc và đừng quên trả sách đúng hạn.</p>
 				</div>
 				<a href="../borrow/history.php"
-					class="button secondary"> <i class="bi bi-clock-history"></i>
+					class="btn btn-outline-secondary"> <i class="bi bi-clock-history"></i>
 					Xem lịch sử
 				</a>
 			</div>
@@ -189,7 +189,7 @@
 								<div class="loan-actions">
 									<a
 										href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/detail/[PLACEHOLDER: r.id]"
-										class="button secondary"> <i class="bi bi-eye"></i> Chi
+										class="btn btn-outline-secondary"> <i class="bi bi-eye"></i> Chi
 										tiết
 									</a>
 									<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
@@ -197,7 +197,7 @@
 											action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: r.id]"
 											method="post" style="margin: 0;"
 											onsubmit="return confirm('Xác nhận trả sách này?')">
-											<button type="submit" class="button primary">
+											<button type="submit" class="btn btn-primary">
 												<i class="bi bi-arrow-return-left"></i> Trả sách
 											</button>
 										</form>
@@ -210,17 +210,17 @@
 			
 
 			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty records]" -->
-				<div class="empty-state panel">
+				<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4">
 					<i class="bi bi-book"></i>
 					<h3>Chưa có cuốn sách nào đang được mượn</h3>
 					<p>Khám phá kho sách và chọn một cuốn sách yêu thích.</p>
 					<a href="../books/index.php"
-						class="button primary"> Xem danh sách sách </a>
+						class="btn btn-primary"> Xem danh sách sách </a>
 				</div>
 			
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
