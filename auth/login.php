@@ -54,17 +54,17 @@
 				<h1>Chào mừng trở lại</h1>
 				<p>Đăng nhập để tiếp tục khám phá thế giới sách.</p>
 
-				<form action="../auth/login.php"
+				<form class="d-flex flex-column gap-3" action="../auth/login.php"
 					method="post">
-					<label> Tên đăng nhập <input type="text" name="username"
+					<label class="d-flex flex-column gap-2 form-label"> Tên đăng nhập <input class="form-control" type="text" name="username"
 						required autofocus placeholder="Nhập tên đăng nhập"
 						autocomplete="username" />
-					</label> <label> Mật khẩu <input type="password" name="password"
+					</label> <label class="d-flex flex-column gap-2 form-label"> Mật khẩu <input class="form-control" type="password" name="password"
 						required placeholder="Nhập mật khẩu"
 						autocomplete="current-password" />
 					</label>
 
-					<button class="btn btn-primary" type="submit">
+					<button class="btn btn-primary w-100 py-2" type="submit">
 						Đăng nhập <i class="bi bi-arrow-right"></i>
 					</button>
 				</form>
