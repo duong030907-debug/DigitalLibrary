@@ -132,7 +132,7 @@
 						</div>
 						<span class="pill blue">[PLACEHOLDER: fn:length(users)] tài khoản</span>
 					</div>
-					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin]" --><div class="admin-actions" style="margin-bottom:16px"><a class="btn btn-primary" href="form.php">Tạo tài khoản</a></div><div class="admin-panel admin-table-wrap">
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin]" --><div class="admin-actions" style="margin-bottom:16px"><a class="btn btn-primary" href="form.php">Tạo tài khoản</a></div><div class="card p-3 admin-table-wrap">
 						<table>
 							<thead>
 								<tr>
