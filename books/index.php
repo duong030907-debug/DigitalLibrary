@@ -400,9 +400,9 @@
 		</div>
 
 		<script>
-  var ctxPath = '[PLACEHOLDER: pageContext.request.contextPath]';
-  var isLoggedIn = [PLACEHOLDER: sessionScope.currentUser != null];
-  var canManageBooks = [PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()];
+  //var ctxPath = '[PLACEHOLDER: pageContext.request.contextPath]';
+  //var isLoggedIn = [PLACEHOLDER: sessionScope.currentUser != null];
+  //var canManageBooks = [PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()];
 
   function setBookView(mode) {
     var grid = document.getElementById('booksGrid');
