@@ -39,7 +39,7 @@
 			</div>
 		
 
-		<main class="min-vh-100 d-flex flex-column align-items-center justify-content-center py-5 px-3">
+		<main class="flex-grow-1 d-flex flex-column align-items-center justify-content-center py-5 px-3">
 			<a class="auth-back" href="../books/index.php">
 				<i class="bi bi-arrow-left"></i> Quay về trang chủ
 			</a>
