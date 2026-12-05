@@ -18,7 +18,7 @@
 	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 <link rel="stylesheet"
-	href="../../public/css/style.css?v=20261129-admin-layout">
+	href="../../public/css/style.css?v=20261205-bootstrap-utilities">
 </head>
 <body>
 	<div class="min-vh-100 d-flex flex-column">
