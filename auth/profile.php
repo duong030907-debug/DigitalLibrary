@@ -19,7 +19,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -67,22 +67,22 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Tài
 					khoản</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">TÀI KHOẢN CỦA BẠN</div>
 					<h1>Thông tin tài khoản</h1>
@@ -90,7 +90,7 @@
 				</div>
 			</div>
 
-			<section class="profile-panel panel">
+			<section class="profile-panel card p-4">
 				<span class="avatar large">[PLACEHOLDER: fn:substring(account.fullName, 0, 2)]</span>
 				<h2>
 					[PLACEHOLDER: account.fullName]
@@ -144,17 +144,17 @@
 				<div
 					style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
 					<a href="../borrow/history.php"
-						class="button soft"> <i class="bi bi-clock-history"></i> Lịch
+						class="btn btn-light text-primary"> <i class="bi bi-clock-history"></i> Lịch
 						sử mượn của tôi
 					</a> <a href="[PLACEHOLDER: pageContext.request.contextPath]/logout"
-						class="button secondary"> <i class="bi bi-box-arrow-right"></i>
+						class="btn btn-outline-secondary"> <i class="bi bi-box-arrow-right"></i>
 						Đăng xuất
 					</a>
 				</div>
 			</section>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
