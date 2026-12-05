@@ -18,7 +18,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 
 		<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty success]" -->
 			<div class="toast" id="flashToast" role="status">
@@ -39,7 +39,7 @@
 			</div>
 		
 
-		<main class="auth-main">
+		<main class="min-vh-100 d-flex flex-column align-items-center justify-content-center py-5 px-3">
 			<a class="auth-back" href="../books/index.php">
 				<i class="bi bi-arrow-left"></i> Quay về trang chủ
 			</a>
@@ -70,7 +70,7 @@
 						autocomplete="new-password" />
 					</label>
 
-					<button class="button primary" type="submit">
+					<button class="btn btn-primary" type="submit">
 						Đăng ký <i class="bi bi-arrow-right"></i>
 					</button>
 				</form>
@@ -87,7 +87,7 @@
 			</section>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
