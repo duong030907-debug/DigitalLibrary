@@ -1,0 +1,141 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="vi" data-bs-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[PLACEHOLDER: pageTitle]— Thư Viện Sách</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet"
+	href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet"
+	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet"
+	href="[PLACEHOLDER: pageContext.request.contextPath]/static/app.css?v=20261129-admin-layout">
+</head>
+<body>
+	<div class="app">
+		<header class="header">
+			<div class="nav-container">
+				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
+					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
+						Viện<span class="brand-light"> Sách</span>
+				</span></a>
+				<button class="mobile-toggle" type="button"
+					aria-label="Mở điều hướng" onclick="toggleMobileNav()">
+					<i class="bi bi-list"></i>
+				</button>
+				<nav class="main-nav" id="mainNav">
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
+						class="bi bi-journals"></i>Sách</a><a
+						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
+						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
+						liệu số</a>
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
+							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
+							mượn</a>
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
+							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
+						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
+								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
+								trị</a>
+						
+					
+				</nav>
+				<div class="account dropdown">
+					<!-- PLACEHOLDER: choose -->
+						<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
+							<button type="button" class="account-button"
+								onclick="toggleDropdown('accountDropdown', event)">
+								<span class="avatar" aria-hidden="true"><i class="bi bi-person-fill"></i></span><span
+									class="account-info"><strong>[PLACEHOLDER: sessionScope.currentUser.fullName]</strong><small>[PLACEHOLDER: sessionScope.currentUser.role]</small></span><i
+									class="bi bi-chevron-down"></i>
+							</button>
+							<div class="dropdown-menu right" id="accountDropdown">
+								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
+									class="bi bi-person"></i>Tài khoản</a><a
+									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
+									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
+							</div>
+						
+						<!-- PLACEHOLDER: otherwise -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
+								class="button light">Đăng nhập</a>
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
+								class="button primary">Đăng ký</a>
+						
+					
+				</div>
+			</div>
+		</header>
+
+		<main class="admin-shell">
+			<aside class="admin-sidebar">
+				<div class="admin-sidebar-label">WORKSPACE</div>
+				<a
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'overview' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin"><i
+					class="bi bi-grid-1x2"></i><span>Tổng quan</span></a>
+				<div class="admin-sidebar-label">QUẢN LÝ THƯ VIỆN</div>
+				<a
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'books' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing"><i
+					class="bi bi-book"></i><span>Kho sách</span></a> <a
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'borrowing' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing"><i
+					class="bi bi-arrow-left-right"></i><span>Mượn và trả</span>
+				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: overdueCount gt 0]" -->
+						<span class="admin-side-count">[PLACEHOLDER: overdueCount]</span>
+					</a> <a
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'users' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users"><i
+					class="bi bi-people"></i><span>Người dùng</span></a> <a
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'documents' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents"><i
+					class="bi bi-file-earmark-text"></i><span>Tài liệu số</span></a>
+				<div class="admin-sidebar-label">PHÂN TÍCH</div>
+				<a
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'reports' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/reports"><i
+					class="bi bi-graph-up-arrow"></i><span>Báo cáo</span></a>
+				<div class="admin-sidebar-bottom">
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"><i
+						class="bi bi-arrow-left"></i> Về trang thư viện</a>
+				</div>
+			</aside>
+			<div class="admin-content">
+				<div class="admin-content-top">
+					<div>
+						<span class="eyebrow">LIBRARY CONTROL CENTER</span>
+						<h1>Phiếu Mượn</h1>
+						<p>[PLACEHOLDER: empty editBook ? 'Nhập thông tin để thêm đầu sách vào thư viện.' : 'Cập nhật thông tin đầu sách trong thư viện.']</p>
+					</div>
+					<span class="pill blue"><i class="bi bi-shield-check"></i> [PLACEHOLDER: account.role]</span>
+				</div>
+				<section class="admin-section"><div class="admin-section-head"><div><div class="eyebrow">LƯU HÀNH SÁCH</div><h2>[PLACEHOLDER: empty editBorrow ? 'Tạo phiếu mượn' : 'Sửa phiếu mượn #'.concat(editBorrow.id)]</h2></div><a class="button secondary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing">Quay lại danh sách</a></div><div class="admin-panel"><!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty editBorrow]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/create" method="post" class="edit-form"><div class="admin-form-grid"><label>Người mượn<select name="accountId" required><!-- PLACEHOLDER: forEachvar="u" items="[PLACEHOLDER: users]" --><!-- PLACEHOLDER: iftest="[PLACEHOLDER: u.active and not u.admin]" --><option value="[PLACEHOLDER: u.id]">[PLACEHOLDER: u.fullName] (@[PLACEHOLDER: u.username])</option></select></label><label>Sách<select name="bookId" required><!-- PLACEHOLDER: forEachvar="b" items="[PLACEHOLDER: books]" --><!-- PLACEHOLDER: iftest="[PLACEHOLDER: b.availableCopies gt 0]" --><option value="[PLACEHOLDER: b.id]">[PLACEHOLDER: b.title] — còn [PLACEHOLDER: b.availableCopies]</option></select></label><label class="wide">Ghi chú<input name="notes" /></label></div><button class="button primary" type="submit">Tạo phiếu mượn</button></form><!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty editBorrow]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: editBorrow.id]/update" method="post" class="edit-form"><label>Hạn trả<input type="date" name="dueDate" required value="[PLACEHOLDER: editBorrow.dueDate]" /></label><label>Ghi chú<input name="notes" value="[PLACEHOLDER: fn:escapeXml(editBorrow.notes)]" /></label><div class="form-actions"><button class="button primary" type="submit">Lưu thay đổi</button></div></form></div></section>
+			</div>
+			</div>
+		</main>
+		<footer class="footer">
+			<div>
+				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
+				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
+			</div>
+			<p>
+				Created by <strong>Ngô Đức Hải</strong><span
+					class="footer-separator"> · </span>24211TT2856
+			</p>
+			<span class="footer-year">© 2026 Thư Viện Sách</span>
+		</footer>
+	</div>
+	<script src="[PLACEHOLDER: pageContext.request.contextPath]/static/app.js"></script>
+</body>
+</html>

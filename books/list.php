@@ -1,13 +1,13 @@
-<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8"%>
-<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
-<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions"%>
-<c:set var="pageTitle" value="Khám Phá Kho Sách" scope="request" />
+
+
+
+
 <!DOCTYPE html>
 <html lang="vi" data-bs-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${pageTitle}— Thư Viện Sách</title>
+<title>[PLACEHOLDER: pageTitle]— Thư Viện Sách</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet"
@@ -15,13 +15,13 @@
 <link rel="stylesheet"
 	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet"
-	href="${pageContext.request.contextPath}/static/app.css?v=20261129-book-cover-url">
+	href="[PLACEHOLDER: pageContext.request.contextPath]/static/app.css?v=20261129-book-cover-url">
 </head>
 <body>
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="${pageContext.request.contextPath}/books"><span
+				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -30,58 +30,57 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="${pageContext.request.contextPath}/books" class="nav-link"><i
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="${pageContext.request.contextPath}/documents"
+						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
-					<c:if test="${sessionScope.currentUser != null}">
-						<a href="${pageContext.request.contextPath}/borrow/active"
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="${pageContext.request.contextPath}/borrow/history"
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
-						<c:if test="${sessionScope.currentUser.canManage()}">
-							<a href="${pageContext.request.contextPath}/admin"
+						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
-						</c:if>
-					</c:if>
+						
+					
 				</nav>
 				<div class="account dropdown">
-					<c:choose>
-						<c:when test="${sessionScope.currentUser != null}">
+					<!-- PLACEHOLDER: choose -->
+						<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 							<button type="button" class="account-button"
 								onclick="toggleDropdown('accountDropdown', event)">
-								<span class="avatar">${sessionScope.currentUser.fullName}</span><span
-									class="account-info"><strong>${sessionScope.currentUser.fullName}</strong><small>${sessionScope.currentUser.role}</small></span><i
+								<span class="avatar">[PLACEHOLDER: sessionScope.currentUser.fullName]</span><span
+									class="account-info"><strong>[PLACEHOLDER: sessionScope.currentUser.fullName]</strong><small>[PLACEHOLDER: sessionScope.currentUser.role]</small></span><i
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="${pageContext.request.contextPath}/profile"><i
+								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
 									class="bi bi-person"></i>Tài khoản</a><a
-									href="${pageContext.request.contextPath}/logout"><i
+									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
-						</c:when>
-						<c:otherwise>
-							<a href="${pageContext.request.contextPath}/login"
+						
+						<!-- PLACEHOLDER: otherwise -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
 								class="button light">Đăng nhập</a>
-							<a href="${pageContext.request.contextPath}/register"
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
 								class="button primary">Đăng ký</a>
-						</c:otherwise>
-					</c:choose>
+						
+					
 				</div>
 			</div>
 		</header>
 
-		<c:set var="totalAvailableSum" value="${0}" />
-		<c:set var="totalCopiesSum" value="${0}" />
-		<c:forEach var="b" items="${books}">
-			<c:set var="totalAvailableSum"
-				value="${totalAvailableSum + b.availableCopies}" />
-			<c:set var="totalCopiesSum" value="${totalCopiesSum + b.totalCopies}" />
-		</c:forEach>
+		
+		
+		<!-- PLACEHOLDER: forEachvar="b" items="[PLACEHOLDER: books]" -->
+			
+			
+		
 
 		<main class="main-container">
 			<div class="breadcrumb">
@@ -94,13 +93,12 @@
 					<h1>Khám phá kho sách</h1>
 					<p>Tìm cuốn sách tiếp theo, mở ra những chân trời tri thức mới.</p>
 				</div>
-				<c:if
-					test="${sessionScope.currentUser != null and sessionScope.currentUser.canManage()}">
-					<a href="${pageContext.request.contextPath}/books/add"
+				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()]" -->
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books/add"
 						class="button primary"> <i class="bi bi-plus-lg"></i> Thêm
 						sách
 					</a>
-				</c:if>
+				
 			</div>
 
 			<div class="library-summary">
@@ -113,15 +111,15 @@
 					</div>
 				</div>
 				<div class="summary-stat">
-					<strong>${fn:length(books) < 10 ? '0' : ''}${fn:length(books)}</strong>
+					<strong>[PLACEHOLDER: fn:length(books) < 10 ? '0' : ''][PLACEHOLDER: fn:length(books)]</strong>
 					<span>Đầu sách</span>
 				</div>
 				<div class="summary-stat">
-					<strong>${totalCopiesSum < 10 ? '0' : ''}${totalCopiesSum}</strong>
+					<strong>[PLACEHOLDER: totalCopiesSum < 10 ? '0' : ''][PLACEHOLDER: totalCopiesSum]</strong>
 					<span>Tổng số bản</span>
 				</div>
 				<div class="summary-stat">
-					<strong>${totalAvailableSum < 10 ? '0' : ''}${totalAvailableSum}</strong>
+					<strong>[PLACEHOLDER: totalAvailableSum < 10 ? '0' : ''][PLACEHOLDER: totalAvailableSum]</strong>
 					<span>Bản sẵn có</span>
 				</div>
 				<i class="bi bi-stars summary-stars"></i>
@@ -129,36 +127,36 @@
 
 			<!-- Bộ lọc & Tìm kiếm -->
 			<div class="filter-panel">
-				<form action="${pageContext.request.contextPath}/books" method="get"
+				<form action="[PLACEHOLDER: pageContext.request.contextPath]/books" method="get"
 					class="search-field">
 					<i class="bi bi-search"></i> <input type="text" name="keyword"
 						aria-label="Tìm sách"
 						placeholder="Tìm theo tên sách hoặc tác giả..."
-						value="${fn:escapeXml(keyword)}" />
-					<c:if test="${not empty keyword}">
-						<a href="${pageContext.request.contextPath}/books"
+						value="[PLACEHOLDER: fn:escapeXml(keyword)]" />
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
 							aria-label="Xóa tìm kiếm"
 							style="color: #8a96a8; display: inline-flex;"> <i
 							class="bi bi-x"></i>
 						</a>
-					</c:if>
+					
 				</form>
 
 				<div class="filter-divider"></div>
 
-				<form action="${pageContext.request.contextPath}/books" method="get"
+				<form action="[PLACEHOLDER: pageContext.request.contextPath]/books" method="get"
 					class="select-field">
 					<i class="bi bi-funnel"></i> <input type="text" name="category"
 						aria-label="Lọc theo danh mục"
 						placeholder="Lọc theo thể loại (Enter)..."
-						value="${fn:escapeXml(selectedCat)}" />
+						value="[PLACEHOLDER: fn:escapeXml(selectedCat)]" />
 				</form>
 
 				<div class="filter-divider"></div>
 
 				<a
-					href="${pageContext.request.contextPath}/books?availableOnly=${availableOnly ? 'false' : 'true'}"
-					class="availability-toggle ${availableOnly ? 'selected' : ''}">
+					href="[PLACEHOLDER: pageContext.request.contextPath]/books?availableOnly=[PLACEHOLDER: availableOnly ? 'false' : 'true']"
+					class="availability-toggle [PLACEHOLDER: availableOnly ? 'selected' : '']">
 					<span class="toggle-track"> <span></span>
 				</span> Chỉ hiện sách còn bản
 				</a>
@@ -167,13 +165,12 @@
 			<!-- Thanh kết quả & Chế độ hiển thị -->
 			<div class="results-bar">
 				<p>
-					Tìm thấy <strong>${fn:length(books)} cuốn sách</strong>
-					<c:if
-						test="${not empty keyword or not empty selectedCat or availableOnly}">
-						<a href="${pageContext.request.contextPath}/books"
+					Tìm thấy <strong>[PLACEHOLDER: fn:length(books)] cuốn sách</strong>
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword or not empty selectedCat or availableOnly]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
 							class="text-button"> Xóa bộ lọc <i class="bi bi-x"></i>
 						</a>
-					</c:if>
+					
 				</p>
 				<div class="view-control">
 					<span>Hiển thị</span>
@@ -189,103 +186,98 @@
 			</div>
 
 			<!-- Danh sách sách -->
-			<c:if test="${not empty books}">
+			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty books]" -->
 				<div class="books-grid" id="booksGrid">
-					<c:forEach var="book" items="${books}" varStatus="st">
-						<c:set var="themeMod" value="${book.id % 6}" />
-						<c:choose>
-							<c:when test="${themeMod == 0}">
-								<c:set var="coverStyle" value="carnegie" />
-							</c:when>
-							<c:when test="${themeMod == 1}">
-								<c:set var="coverStyle" value="alchemist" />
-							</c:when>
-							<c:when test="${themeMod == 2}">
-								<c:set var="coverStyle" value="thinking" />
-							</c:when>
-							<c:when test="${themeMod == 3}">
-								<c:set var="coverStyle" value="youth" />
-							</c:when>
-							<c:when test="${themeMod == 4}">
-								<c:set var="coverStyle" value="forest" />
-							</c:when>
-							<c:otherwise>
-								<c:set var="coverStyle" value="sapiens" />
-							</c:otherwise>
-						</c:choose>
-						<c:set var="isBorrowed"
-							value="${borrowedIds != null and borrowedIds.contains(book.id)}" />
+					<!-- PLACEHOLDER: forEachvar="book" items="[PLACEHOLDER: books]" varStatus="st" -->
+						
+						<!-- PLACEHOLDER: choose -->
+							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 0]" -->
+								
+							
+							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 1]" -->
+								
+							
+							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 2]" -->
+								
+							
+							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 3]" -->
+								
+							
+							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 4]" -->
+								
+							
+							<!-- PLACEHOLDER: otherwise -->
+								
+							
+						
+						
 
-						<article class="book-card" data-id="${book.id}"
-							data-title="${fn:escapeXml(book.title)}"
-							data-author="${fn:escapeXml(book.author)}"
-							data-category="${fn:escapeXml(empty book.category ? 'Thư viện' : book.category)}"
-							data-publisher="${fn:escapeXml(empty book.publisher ? 'TỦ SÁCH TRI THỨC' : book.publisher)}"
-							data-year="${fn:escapeXml(book.publishYear)}"
-							data-description="${fn:escapeXml(empty book.description ? 'Chưa có mô tả cho cuốn sách này.' : book.description)}"
-							data-available="${book.availableCopies}"
-							data-total="${book.totalCopies}" data-hascover="${book.hasCover}" data-hasimage="${book.hasImage}" data-imagepath="${fn:escapeXml(book.imagePath)}"
-							data-coverstyle="${coverStyle}" data-borrowed="${isBorrowed}">
+						<article class="book-card" data-id="[PLACEHOLDER: book.id]"
+							data-title="[PLACEHOLDER: fn:escapeXml(book.title)]"
+							data-author="[PLACEHOLDER: fn:escapeXml(book.author)]"
+							data-category="[PLACEHOLDER: fn:escapeXml(empty book.category ? 'Thư viện' : book.category)]"
+							data-publisher="[PLACEHOLDER: fn:escapeXml(empty book.publisher ? 'TỦ SÁCH TRI THỨC' : book.publisher)]"
+							data-year="[PLACEHOLDER: fn:escapeXml(book.publishYear)]"
+							data-description="[PLACEHOLDER: fn:escapeXml(empty book.description ? 'Chưa có mô tả cho cuốn sách này.' : book.description)]"
+							data-available="[PLACEHOLDER: book.availableCopies]"
+							data-total="[PLACEHOLDER: book.totalCopies]" data-hascover="[PLACEHOLDER: book.hasCover]" data-hasimage="[PLACEHOLDER: book.hasImage]" data-imagepath="[PLACEHOLDER: fn:escapeXml(book.imagePath)]"
+							data-coverstyle="[PLACEHOLDER: coverStyle]" data-borrowed="[PLACEHOLDER: isBorrowed]">
 
 							<button type="button" class="cover-button"
 								onclick="openBookDetail(this.closest('.book-card'))"
-								aria-label="Xem ${fn:escapeXml(book.title)}">
-								<c:choose>
-									<c:when test="${book.hasImage}">
+								aria-label="Xem [PLACEHOLDER: fn:escapeXml(book.title)]">
+								<!-- PLACEHOLDER: choose -->
+									<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.hasImage]" -->
 										<img
-											src="${not empty book.imagePath ? fn:escapeXml(book.imagePath) : pageContext.request.contextPath.concat('/books/').concat(book.id).concat('/cover')}"
-											class="book-cover-img" alt="${fn:escapeXml(book.title)}" />
-									</c:when>
-									<c:otherwise>
-										<div class="book-cover ${coverStyle}">
+											src="[PLACEHOLDER: not empty book.imagePath ? fn:escapeXml(book.imagePath) : pageContext.request.contextPath.concat('/books/').concat(book.id).concat('/cover')]"
+											class="book-cover-img" alt="[PLACEHOLDER: fn:escapeXml(book.title)]" />
+									
+									<!-- PLACEHOLDER: otherwise -->
+										<div class="book-cover [PLACEHOLDER: coverStyle]">
 											<div class="cover-art"></div>
 											<div class="cover-top">
-												<c:out value="${book.author}" />
+												[PLACEHOLDER: book.author]
 											</div>
 											<div class="cover-title">
-												<c:out value="${book.title}" />
+												[PLACEHOLDER: book.title]
 											</div>
 											<div class="cover-subtitle">
-												<c:out
-													value="${empty book.category ? 'THƯ VIỆN SÁCH' : book.category}" />
+												[PLACEHOLDER: empty book.category ? 'THƯ VIỆN SÁCH' : book.category]
 											</div>
 											<div class="cover-publisher">
-												<c:out
-													value="${empty book.publisher ? 'TỦ SÁCH TRI THỨC' : book.publisher}" />
+												[PLACEHOLDER: empty book.publisher ? 'TỦ SÁCH TRI THỨC' : book.publisher]
 											</div>
 										</div>
-									</c:otherwise>
-								</c:choose>
+									
+								
 								<span class="cover-preview"> <i class="bi bi-eye"></i>
 									Xem chi tiết
 								</span>
-								<c:if test="${book.availableCopies <= 0}">
+								<!-- PLACEHOLDER: iftest="[PLACEHOLDER: book.availableCopies <= 0]" -->
 									<span class="cover-unavailable">Tạm hết bản</span>
-								</c:if>
+								
 							</button>
 
 							<div class="book-content">
 								<div class="book-meta">
-									<span class="genre-tag genre-${st.index % 4}"> <c:out
-											value="${empty book.category ? 'Sách chung' : book.category}" />
+									<span class="genre-tag genre-[PLACEHOLDER: st.index % 4]"> [PLACEHOLDER: empty book.category ? 'Sách chung' : book.category]
 									</span>
 									<div style="display: flex; align-items: center; gap: 2px;">
-										<c:if test="${book.hasCover}">
+										<!-- PLACEHOLDER: iftest="[PLACEHOLDER: book.hasCover]" -->
 											<a
-												href="${pageContext.request.contextPath}/books/${book.id}/cover?download=true"
+												href="[PLACEHOLDER: pageContext.request.contextPath]/books/[PLACEHOLDER: book.id]/cover?download=true"
 												class="icon-button" title="Tải ảnh bìa"> <i
 												class="bi bi-image"></i>
 											</a>
-										</c:if>
-										<c:if
-											test="${sessionScope.currentUser != null and sessionScope.currentUser.canManage()}">
+										
+										<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()]" -->
 											<a
-												href="${pageContext.request.contextPath}/books/edit/${book.id}"
+												href="[PLACEHOLDER: pageContext.request.contextPath]/books/edit/[PLACEHOLDER: book.id]"
 												class="icon-button" title="Chỉnh sửa sách"> <i
 												class="bi bi-pencil"></i>
 											</a>
 											<form
-												action="${pageContext.request.contextPath}/books/delete/${book.id}"
+												action="[PLACEHOLDER: pageContext.request.contextPath]/books/delete/[PLACEHOLDER: book.id]"
 												method="post" style="display: inline;"
 												onsubmit="return confirm('Xác nhận xóa cuốn sách này?')">
 												<button type="submit" class="icon-button danger"
@@ -293,90 +285,88 @@
 													<i class="bi bi-trash3"></i>
 												</button>
 											</form>
-										</c:if>
+										
 									</div>
 								</div>
 
 								<button type="button" class="title-button"
 									onclick="openBookDetail(this.closest('.book-card'))">
 									<h2>
-										<c:out value="${book.title}" />
+										[PLACEHOLDER: book.title]
 									</h2>
 								</button>
 
 								<p class="author">
 									<i class="bi bi-person"></i>
-									<c:out value="${book.author}" />
-									<c:if test="${not empty book.publishYear}">
-										<span>&middot; ${book.publishYear}</span>
-									</c:if>
+									[PLACEHOLDER: book.author]
+									<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty book.publishYear]" -->
+										<span>&middot; [PLACEHOLDER: book.publishYear]</span>
+									
 								</p>
 
 								<p class="book-description">
-									<c:out
-										value="${empty book.description ? 'Khám phá nội dung cuốn sách tại thư viện.' : book.description}" />
+									[PLACEHOLDER: empty book.description ? 'Khám phá nội dung cuốn sách tại thư viện.' : book.description]
 								</p>
 
 								<div class="book-footer">
 									<span
-										class="stock ${book.availableCopies <= 0 ? 'out-of-stock' : ''}">
-										<span class="status-dot"></span> <c:choose>
-											<c:when test="${book.availableCopies > 0}">Còn ${book.availableCopies}/${book.totalCopies} bản</c:when>
-											<c:otherwise>Hết bản</c:otherwise>
-										</c:choose>
+										class="stock [PLACEHOLDER: book.availableCopies <= 0 ? 'out-of-stock' : '']">
+										<span class="status-dot"></span> <!-- PLACEHOLDER: choose -->
+											<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.availableCopies --> 0]">Còn [PLACEHOLDER: book.availableCopies]/[PLACEHOLDER: book.totalCopies] bản
+											<!-- PLACEHOLDER: otherwise -->Hết bản
+										
 									</span>
 
-									<c:choose>
-										<c:when test="${isBorrowed}">
+									<!-- PLACEHOLDER: choose -->
+										<!-- PLACEHOLDER: whentest="[PLACEHOLDER: isBorrowed]" -->
 											<button type="button" class="borrow-button" disabled>
 												<i class="bi bi-bookmark-check"></i> Đang mượn
 											</button>
-										</c:when>
-										<c:when test="${book.availableCopies <= 0}">
+										
+										<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.availableCopies <= 0]" -->
 											<button type="button" class="borrow-button" disabled>
 												<i class="bi bi-bookmark-plus"></i> Hết bản
 											</button>
-										</c:when>
-										<c:when test="${sessionScope.currentUser != null}">
+										
+										<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 											<form
-												action="${pageContext.request.contextPath}/borrow/request"
+												action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/request"
 												method="post" style="margin: 0;">
-												<input type="hidden" name="bookId" value="${book.id}" />
+												<input type="hidden" name="bookId" value="[PLACEHOLDER: book.id]" />
 												<button type="submit" class="borrow-button">
 													<i class="bi bi-bookmark-plus"></i> Mượn sách
 												</button>
 											</form>
-										</c:when>
-										<c:otherwise>
-											<a href="${pageContext.request.contextPath}/login"
+										
+										<!-- PLACEHOLDER: otherwise -->
+											<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
 												class="borrow-button"> <i class="bi bi-bookmark-plus"></i>
 												Mượn sách
 											</a>
-										</c:otherwise>
-									</c:choose>
+										
+									
 								</div>
 							</div>
 						</article>
-					</c:forEach>
+					
 				</div>
 
 				<div class="catalog-end">
-					<span></span> Bạn đã xem tất cả ${fn:length(books)} cuốn sách <span></span>
+					<span></span> Bạn đã xem tất cả [PLACEHOLDER: fn:length(books)] cuốn sách <span></span>
 				</div>
-			</c:if>
+			
 
-			<c:if test="${empty books}">
+			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty books]" -->
 				<div class="empty-state panel">
 					<i class="bi bi-search"></i>
 					<h3>Không tìm thấy sách nào</h3>
 					<p>Thử một từ khóa khác hoặc xóa bộ lọc.</p>
-					<c:if
-						test="${not empty keyword or not empty selectedCat or availableOnly}">
-						<a href="${pageContext.request.contextPath}/books"
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword or not empty selectedCat or availableOnly]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
 							class="button secondary"> Xóa bộ lọc </a>
-					</c:if>
+					
 				</div>
-			</c:if>
+			
 		</main>
 
 		<!-- Modal Xem Chi Tiết Sách -->
@@ -410,9 +400,9 @@
 		</div>
 
 		<script>
-  var ctxPath = '${pageContext.request.contextPath}';
-  var isLoggedIn = ${sessionScope.currentUser != null};
-  var canManageBooks = ${sessionScope.currentUser != null and sessionScope.currentUser.canManage()};
+  var ctxPath = '[PLACEHOLDER: pageContext.request.contextPath]';
+  var isLoggedIn = [PLACEHOLDER: sessionScope.currentUser != null];
+  var canManageBooks = [PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()];
 
   function setBookView(mode) {
     var grid = document.getElementById('booksGrid');
@@ -540,6 +530,6 @@
 			<span class="footer-year">© 2026 Thư Viện Sách</span>
 		</footer>
 	</div>
-	<script src="${pageContext.request.contextPath}/static/app.js"></script>
+	<script src="[PLACEHOLDER: pageContext.request.contextPath]/static/app.js"></script>
 </body>
 </html>

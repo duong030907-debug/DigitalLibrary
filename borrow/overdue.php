@@ -1,13 +1,13 @@
-<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8"%>
-<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
-<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions"%>
-<c:set var="pageTitle" value="Danh Sách Mượn Quá Hạn" scope="request" />
+
+
+
+
 <!DOCTYPE html>
 <html lang="vi" data-bs-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${pageTitle}— Thư Viện Sách</title>
+<title>[PLACEHOLDER: pageTitle]— Thư Viện Sách</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet"
@@ -15,13 +15,13 @@
 <link rel="stylesheet"
 	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet"
-	href="${pageContext.request.contextPath}/static/app.css">
+	href="[PLACEHOLDER: pageContext.request.contextPath]/static/app.css">
 </head>
 <body>
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="${pageContext.request.contextPath}/books"><span
+				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -30,47 +30,47 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="${pageContext.request.contextPath}/books" class="nav-link"><i
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="${pageContext.request.contextPath}/documents"
+						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
-					<c:if test="${sessionScope.currentUser != null}">
-						<a href="${pageContext.request.contextPath}/borrow/active"
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="${pageContext.request.contextPath}/borrow/history"
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
-						<c:if test="${sessionScope.currentUser.canManage()}">
-							<a href="${pageContext.request.contextPath}/admin"
+						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
-						</c:if>
-					</c:if>
+						
+					
 				</nav>
 				<div class="account dropdown">
-					<c:choose>
-						<c:when test="${sessionScope.currentUser != null}">
+					<!-- PLACEHOLDER: choose -->
+						<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 							<button type="button" class="account-button"
 								onclick="toggleDropdown('accountDropdown', event)">
-								<span class="avatar">${sessionScope.currentUser.fullName}</span><span
-									class="account-info"><strong>${sessionScope.currentUser.fullName}</strong><small>${sessionScope.currentUser.role}</small></span><i
+								<span class="avatar">[PLACEHOLDER: sessionScope.currentUser.fullName]</span><span
+									class="account-info"><strong>[PLACEHOLDER: sessionScope.currentUser.fullName]</strong><small>[PLACEHOLDER: sessionScope.currentUser.role]</small></span><i
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="${pageContext.request.contextPath}/profile"><i
+								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
 									class="bi bi-person"></i>Tài khoản</a><a
-									href="${pageContext.request.contextPath}/logout"><i
+									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
-						</c:when>
-						<c:otherwise>
-							<a href="${pageContext.request.contextPath}/login"
+						
+						<!-- PLACEHOLDER: otherwise -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
 								class="button light">Đăng nhập</a>
-							<a href="${pageContext.request.contextPath}/register"
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
 								class="button primary">Đăng ký</a>
-						</c:otherwise>
-					</c:choose>
+						
+					
 				</div>
 			</div>
 		</header>
@@ -87,21 +87,21 @@
 					<h1>Danh sách mượn quá hạn</h1>
 					<p>Theo dõi những cuốn sách đã quá hạn cần được hoàn trả.</p>
 				</div>
-				<a href="${pageContext.request.contextPath}/admin/stats"
+				<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin/stats"
 					class="button secondary"> <i class="bi bi-arrow-left"></i> Quay
 					lại thống kê
 				</a>
 			</div>
 
-			<c:if test="${empty records}">
+			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty records]" -->
 				<div class="empty-state panel">
 					<i class="bi bi-check-circle"></i>
 					<h3>Không có sách nào đang quá hạn!</h3>
 					<p>Tất cả các lượt mượn đều đang trong thời hạn tiêu chuẩn.</p>
 				</div>
-			</c:if>
+			
 
-			<c:if test="${not empty records}">
+			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty records]" -->
 				<div class="table-panel">
 					<table>
 						<thead>
@@ -117,30 +117,30 @@
 							</tr>
 						</thead>
 						<tbody>
-							<c:forEach var="r" items="${records}" varStatus="s">
+							<!-- PLACEHOLDER: forEachvar="r" items="[PLACEHOLDER: records]" varStatus="s" -->
 								<tr>
-									<td>${s.index + 1}</td>
-									<td class="table-title"><c:out value="${r.book.title}" />
+									<td>[PLACEHOLDER: s.index + 1]</td>
+									<td class="table-title">[PLACEHOLDER: r.book.title]
 										<div class="muted" style="margin-top: 3px;">
-											<c:out value="${r.book.author}" />
+											[PLACEHOLDER: r.book.author]
 										</div></td>
-									<td><strong><c:out value="${r.account.fullName}" /></strong>
+									<td><strong>[PLACEHOLDER: r.account.fullName]</strong>
 										<div class="muted" style="margin-top: 3px;">
-											<c:out value="${r.account.username}" />
+											[PLACEHOLDER: r.account.username]
 										</div></td>
-									<td>${r.borrowDate}</td>
-									<td style="color: #dc7777; font-weight: 600;">${r.dueDate}</td>
+									<td>[PLACEHOLDER: r.borrowDate]</td>
+									<td style="color: #dc7777; font-weight: 600;">[PLACEHOLDER: r.dueDate]</td>
 									<td><span class="pill red">Quá hạn</span></td>
 									<td class="muted">2.000 ₫ / ngày trễ</td>
 									<td class="align-right">
 										<div
 											style="display: inline-flex; gap: 8px; align-items: center;">
 											<a
-												href="${pageContext.request.contextPath}/borrow/detail/${r.id}"
+												href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/detail/[PLACEHOLDER: r.id]"
 												class="text-button"> <i class="bi bi-eye"></i> Chi tiết
 											</a>
 											<form
-												action="${pageContext.request.contextPath}/borrow/return/${r.id}"
+												action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: r.id]"
 												method="post" style="margin: 0; display: inline;"
 												onsubmit="return confirm('Xác nhận trả sách và tính phí phạt quá hạn?')">
 												<button type="submit" class="button primary"
@@ -151,11 +151,11 @@
 										</div>
 									</td>
 								</tr>
-							</c:forEach>
+							
 						</tbody>
 					</table>
 				</div>
-			</c:if>
+			
 		</main>
 
 		<footer class="footer">
@@ -170,6 +170,6 @@
 			<span class="footer-year">© 2026 Thư Viện Sách</span>
 		</footer>
 	</div>
-	<script src="${pageContext.request.contextPath}/static/app.js"></script>
+	<script src="[PLACEHOLDER: pageContext.request.contextPath]/static/app.js"></script>
 </body>
 </html>

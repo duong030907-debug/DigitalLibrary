@@ -1,15 +1,15 @@
-<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8"%>
-<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
-<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions"%>
-<%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt"%>
-<c:set var="pageTitle" value="Quản Lý Tài Liệu Số" scope="request" />
-<c:set var="activeAdminPage" value="documents" scope="request" />
+
+
+
+
+
+
 <!DOCTYPE html>
 <html lang="vi" data-bs-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${pageTitle}— Thư Viện Sách</title>
+<title>[PLACEHOLDER: pageTitle]— Thư Viện Sách</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet"
@@ -17,13 +17,13 @@
 <link rel="stylesheet"
 	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet"
-	href="${pageContext.request.contextPath}/static/app.css?v=20261129-admin-layout">
+	href="[PLACEHOLDER: pageContext.request.contextPath]/static/app.css?v=20261129-admin-layout">
 </head>
 <body>
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="${pageContext.request.contextPath}/books"><span
+				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -32,47 +32,47 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="${pageContext.request.contextPath}/books" class="nav-link"><i
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="${pageContext.request.contextPath}/documents"
+						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
-					<c:if test="${sessionScope.currentUser != null}">
-						<a href="${pageContext.request.contextPath}/borrow/active"
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="${pageContext.request.contextPath}/borrow/history"
+						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
-						<c:if test="${sessionScope.currentUser.canManage()}">
-							<a href="${pageContext.request.contextPath}/admin"
+						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
-						</c:if>
-					</c:if>
+						
+					
 				</nav>
 				<div class="account dropdown">
-					<c:choose>
-						<c:when test="${sessionScope.currentUser != null}">
+					<!-- PLACEHOLDER: choose -->
+						<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 							<button type="button" class="account-button"
 								onclick="toggleDropdown('accountDropdown', event)">
 								<span class="avatar" aria-hidden="true"><i class="bi bi-person-fill"></i></span><span
-									class="account-info"><strong>${sessionScope.currentUser.fullName}</strong><small>${sessionScope.currentUser.role}</small></span><i
+									class="account-info"><strong>[PLACEHOLDER: sessionScope.currentUser.fullName]</strong><small>[PLACEHOLDER: sessionScope.currentUser.role]</small></span><i
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="${pageContext.request.contextPath}/profile"><i
+								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
 									class="bi bi-person"></i>Tài khoản</a><a
-									href="${pageContext.request.contextPath}/logout"><i
+									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
-						</c:when>
-						<c:otherwise>
-							<a href="${pageContext.request.contextPath}/login"
+						
+						<!-- PLACEHOLDER: otherwise -->
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
 								class="button light">Đăng nhập</a>
-							<a href="${pageContext.request.contextPath}/register"
+							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
 								class="button primary">Đăng ký</a>
-						</c:otherwise>
-					</c:choose>
+						
+					
 				</div>
 			</div>
 		</header>
@@ -81,30 +81,30 @@
 			<aside class="admin-sidebar">
 				<div class="admin-sidebar-label">WORKSPACE</div>
 				<a
-					class="admin-side-link ${activeAdminPage eq 'overview' ? 'active' : ''}"
-					href="${pageContext.request.contextPath}/admin"><i
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'overview' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin"><i
 					class="bi bi-grid-1x2"></i><span>Tổng quan</span></a>
 				<div class="admin-sidebar-label">QUẢN LÝ THƯ VIỆN</div>
 				<a
-					class="admin-side-link ${activeAdminPage eq 'books' ? 'active' : ''}"
-					href="${pageContext.request.contextPath}/admin/books"><i
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'books' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books"><i
 					class="bi bi-book"></i><span>Kho sách</span></a><a
-					class="admin-side-link ${activeAdminPage eq 'borrowing' ? 'active' : ''}"
-					href="${pageContext.request.contextPath}/admin/borrowing"><i
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'borrowing' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing"><i
 					class="bi bi-arrow-left-right"></i><span>Mượn và trả</span></a><a
-					class="admin-side-link ${activeAdminPage eq 'users' ? 'active' : ''}"
-					href="${pageContext.request.contextPath}/admin/users"><i
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'users' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users"><i
 					class="bi bi-people"></i><span>Người dùng</span></a><a
-					class="admin-side-link ${activeAdminPage eq 'documents' ? 'active' : ''}"
-					href="${pageContext.request.contextPath}/admin/documents"><i
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'documents' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents"><i
 					class="bi bi-file-earmark-text"></i><span>Tài liệu số</span></a>
 				<div class="admin-sidebar-label">PHÂN TÍCH</div>
 				<a
-					class="admin-side-link ${activeAdminPage eq 'reports' ? 'active' : ''}"
-					href="${pageContext.request.contextPath}/admin/reports"><i
+					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'reports' ? 'active' : '']"
+					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/reports"><i
 					class="bi bi-graph-up-arrow"></i><span>Báo cáo</span></a>
 				<div class="admin-sidebar-bottom">
-					<a href="${pageContext.request.contextPath}/books"><i
+					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"><i
 						class="bi bi-arrow-left"></i> Về trang thư viện</a>
 				</div>
 			</aside>
@@ -116,7 +116,7 @@
 						<p>Quản lý và theo dõi hoạt động thư viện.</p>
 					</div>
 					<span class="pill blue"><i class="bi bi-shield-check"></i>
-						${account.role}</span>
+						[PLACEHOLDER: account.role]</span>
 				</div>
 				<section id="documents" class="admin-section">
 					<div class="admin-section-head">
@@ -126,9 +126,9 @@
 							<p>Đăng tải và quản lý tài liệu PDF, DOC, DOCX (tối đa 50
 								MB).</p>
 						</div>
-						<span class="pill blue">${fn:length(documents)} tài liệu</span>
+						<span class="pill blue">[PLACEHOLDER: fn:length(documents)] tài liệu</span>
 					</div>
-							<div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="${pageContext.request.contextPath}/admin/documents/new">Upload tài liệu</a></div><div class="admin-panel admin-table-wrap">
+							<div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/new">Upload tài liệu</a></div><div class="admin-panel admin-table-wrap">
 							<h3>Tài liệu đã đăng</h3>
 							<table>
 								<thead>
@@ -139,21 +139,21 @@
 									</tr>
 								</thead>
 								<tbody>
-									<c:forEach var="d" items="${documents}">
+									<!-- PLACEHOLDER: forEachvar="d" items="[PLACEHOLDER: documents]" -->
 										<tr>
-											<td><strong><c:out value="${d.title}" /></strong>
+											<td><strong>[PLACEHOLDER: d.title]</strong>
 											<div class="admin-mini">
-													<c:out value="${d.fileName}" />
+													[PLACEHOLDER: d.fileName]
 													·
-													<c:out value="${d.documentType}" />
+													[PLACEHOLDER: d.documentType]
 												</div></td>
-											<td>${d.downloadCount}</td>
+											<td>[PLACEHOLDER: d.downloadCount]</td>
 											<td><div class="admin-actions">
 													<a class="text-button"
-														href="${pageContext.request.contextPath}/admin/documents/${d.id}/edit">Sửa</a><a class="text-button" href="${pageContext.request.contextPath}/documents/download/${d.id}"
+														href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/[PLACEHOLDER: d.id]/edit">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/documents/download/[PLACEHOLDER: d.id]"
 														target="_blank">Mở</a>
 													<form method="post"
-														action="${pageContext.request.contextPath}/documents/delete/${d.id}"
+														action="[PLACEHOLDER: pageContext.request.contextPath]/documents/delete/[PLACEHOLDER: d.id]"
 														onsubmit="return confirm('Xóa tài liệu này?')">
 														<button class="icon-button danger" type="submit">
 															<i class="bi bi-trash"></i>
@@ -161,12 +161,12 @@
 													</form>
 												</div></td>
 										</tr>
-									</c:forEach>
-									<c:if test="${empty documents}">
+									
+									<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty documents]" -->
 										<tr>
 											<td colspan="3" class="admin-empty">Chưa có tài liệu.</td>
 										</tr>
-									</c:if>
+									
 								</tbody>
 							</table>
 						</div>
@@ -186,6 +186,6 @@
 			<span class="footer-year">© 2026 Thư Viện Sách</span>
 		</footer>
 	</div>
-	<script src="${pageContext.request.contextPath}/static/app.js"></script>
+	<script src="[PLACEHOLDER: pageContext.request.contextPath]/static/app.js"></script>
 </body>
 </html>
