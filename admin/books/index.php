@@ -135,7 +135,7 @@
 					</div>
 					<div class="card p-3">
 						<div class="admin-table-wrap">
-							<table>
+							<table class="table table-hover align-middle mb-0">
 								<thead><tr><th style="width:34%">Tên sách</th><th>Tác giả</th><th>Thể loại</th><th>Tồn kho</th><th class="align-right">Thao tác</th></tr></thead>
 								<tbody>
 									<!-- PLACEHOLDER: forEachvar="b" items="[PLACEHOLDER: books]" -->
