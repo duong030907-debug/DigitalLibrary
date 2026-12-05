@@ -388,7 +388,7 @@
 						<i class="bi bi-person"></i> <span id="modalAuthor"></span>
 					</p>
 					<p id="modalDescription"></p>
-					<div class="notice">
+					<div class="alert alert-primary d-flex align-items-center gap-2 mb-4">
 						<i class="bi bi-info-circle"></i> <span>Thời gian mượn tiêu
 							chuẩn: <strong>14 ngày</strong>
 						</span>
