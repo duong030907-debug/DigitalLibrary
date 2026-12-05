@@ -1095,22 +1095,6 @@ a {
   color: #2e4e7e;
   margin-bottom: 28px;
 }
-.auth-card h1 {
-  font-size: 23px;
-  text-align: center;
-  letter-spacing: -.7px;
-}
-.auth-card>p {
-  font-size: 11px;
-  color: #96a4b9;
-  text-align: center;
-  margin: 10px 0 26px;
-  line-height: 1.8;
-}
-.auth-card input {
-  font-size: 12px;
-  padding: 12px 13px;
-}
 .auth-switch {
   border-top: 1px solid var(--border);
   padding-top: 22px;
