@@ -126,7 +126,7 @@
 						<div><div class="eyebrow">THÔNG TIN SÁCH</div><h2>Thông tin đầu sách</h2></div>
 						<a class="btn btn-outline-secondary" href="../../admin/books/index.php"><i class="bi bi-arrow-left"></i> Về danh mục</a>
 					</div>
-					<div class="admin-panel" style="max-width:900px">
+					<div class="card p-3" style="max-width:900px">
 						<form action="[PLACEHOLDER: pageContext.request.contextPath][PLACEHOLDER: empty editBook ? '/admin/books/create' : '/admin/books/'.concat(editBook.id).concat('/update')]" method="post" class="edit-form">
 							<div class="admin-form-grid">
 								<label class="wide">Tên sách *<input name="title" required value="[PLACEHOLDER: fn:escapeXml(editBook.title)]" placeholder="Tên sách" /></label>
