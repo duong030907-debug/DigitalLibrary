@@ -20,7 +20,7 @@
 	href="../public/css/style.css?v=20261129-admin-layout">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -68,22 +68,22 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Thống
 					kê &amp; Báo cáo</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">TỔNG QUAN THƯ VIỆN</div>
 					<h1>Thống kê &amp; Báo cáo</h1>
@@ -137,7 +137,7 @@
 
 			<!-- Báo cáo hoạt động & Bảng xếp hạng -->
 			<div class="report-grid">
-				<section class="panel">
+				<section class="card p-4">
 					<div class="panel-heading">
 						<h2>
 							<i class="bi bi-bar-chart"></i> Hoạt động mượn trả
@@ -248,7 +248,7 @@
 					</p>
 				</section>
 
-				<section class="panel">
+				<section class="card p-4">
 					<div class="panel-heading">
 						<h2>
 							<i class="bi bi-trophy"></i> Sách được yêu thích
@@ -257,7 +257,7 @@
 					</div>
 
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty mostBorrowed]" -->
-						<div class="empty-state" style="padding: 40px 10px;">
+						<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary" style="padding: 40px 10px;">
 							<i class="bi bi-trophy"></i>
 							<p>Chưa có dữ liệu mượn sách.</p>
 						</div>
@@ -324,7 +324,7 @@
 			</section>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
