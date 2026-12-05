@@ -145,7 +145,7 @@
 					</div>
 					<div class="card p-3 admin-table-wrap" style="margin-top: 16px">
 						<h3>Top sách được mượn nhiều</h3>
-						<table>
+						<table class="table table-hover align-middle mb-0">
 							<thead>
 								<tr>
 									<th>#</th>
