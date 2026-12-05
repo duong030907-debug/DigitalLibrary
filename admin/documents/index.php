@@ -131,7 +131,7 @@
 					</div>
 							<div class="admin-actions" style="margin-bottom:16px"><a class="btn btn-primary" href="form.php">Upload tài liệu</a></div><div class="card p-3 admin-table-wrap">
 							<h3>Tài liệu đã đăng</h3>
-							<table>
+							<table class="table table-hover align-middle mb-0">
 								<thead>
 									<tr>
 										<th>Tài liệu</th>
