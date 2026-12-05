@@ -21,7 +21,7 @@
 	href="../../public/css/style.css?v=20261129-admin-layout">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../../books/index.php"><span
@@ -69,9 +69,9 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
@@ -124,7 +124,7 @@
 				<section class="admin-section">
 					<div class="admin-section-head">
 						<div><div class="eyebrow">THÔNG TIN SÁCH</div><h2>Thông tin đầu sách</h2></div>
-						<a class="button secondary" href="../../admin/books/index.php"><i class="bi bi-arrow-left"></i> Về danh mục</a>
+						<a class="btn btn-outline-secondary" href="../../admin/books/index.php"><i class="bi bi-arrow-left"></i> Về danh mục</a>
 					</div>
 					<div class="admin-panel" style="max-width:900px">
 						<form action="[PLACEHOLDER: pageContext.request.contextPath][PLACEHOLDER: empty editBook ? '/admin/books/create' : '/admin/books/'.concat(editBook.id).concat('/update')]" method="post" class="edit-form">
@@ -139,8 +139,8 @@
 								<label class="wide">Mô tả<textarea name="description" rows="4">[PLACEHOLDER: editBook.description]</textarea></label>
 							</div>
 							<div class="form-actions">
-								<a class="button secondary" href="../../admin/books/index.php">Hủy</a>
-								<button class="button primary" type="submit"><i class="bi bi-check-lg"></i> [PLACEHOLDER: empty editBook ? 'Thêm sách' : 'Lưu thay đổi']</button>
+								<a class="btn btn-outline-secondary" href="../../admin/books/index.php">Hủy</a>
+								<button class="btn btn-primary" type="submit"><i class="bi bi-check-lg"></i> [PLACEHOLDER: empty editBook ? 'Thêm sách' : 'Lưu thay đổi']</button>
 							</div>
 						</form>
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty editBook]" -->
@@ -148,7 +148,7 @@
 							<h3>Ảnh bìa: [PLACEHOLDER: editBook.title]</h3>
 							<form action="[PLACEHOLDER: pageContext.request.contextPath]/books/[PLACEHOLDER: editBook.id]/cover" method="post" enctype="multipart/form-data" class="edit-form">
 								<label>Chọn ảnh bìa<input type="file" name="file" accept="image/*" required /></label>
-								<button class="button secondary" type="submit"><i class="bi bi-image"></i> Tải ảnh bìa lên</button>
+								<button class="btn btn-outline-secondary" type="submit"><i class="bi bi-image"></i> Tải ảnh bìa lên</button>
 							</form>
 						
 					</div>
@@ -156,7 +156,7 @@
 			</div>
 			</div>
 		</main>
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
