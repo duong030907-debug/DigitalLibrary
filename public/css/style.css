@@ -864,35 +864,6 @@ a {
 .table-panel {
   overflow: auto;
 }
-.table-panel table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: left;
-  white-space: nowrap;
-  font-size: 11px;
-}
-.table-panel th {
-  background: #fafbfd;
-  color: #8c98aa;
-  font-size: 9px;
-  text-transform: uppercase;
-  font-weight: 550;
-  letter-spacing: .6px;
-  padding: 17px 22px;
-  border-bottom: 1px solid var(--border);
-}
-.table-panel td {
-  padding: 19px 22px;
-  border-bottom: 1px solid #eff2f6;
-  color: #718098;
-  vertical-align: middle;
-}
-.table-panel tr:last-child td {
-  border-bottom: 0;
-}
-.table-panel tbody tr:hover {
-  background: #fcfdff;
-}
 .table-panel .table-title {
   color: #344c6c;
   font-weight: 550;
@@ -1721,10 +1692,6 @@ a {
 }
 .admin-table-wrap {
   overflow-x: auto;
-}
-.admin-table-wrap table {
-  min-width: 760px;
-  width: 100%;
 }
 .admin-actions {
   display: flex;
