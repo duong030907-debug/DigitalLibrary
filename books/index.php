@@ -19,7 +19,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -67,9 +67,9 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
@@ -83,12 +83,12 @@
 			
 		
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Sách</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">MỖI TRANG SÁCH, MỘT THẾ GIỚI MỚI</div>
 					<h1>Khám phá kho sách</h1>
@@ -96,7 +96,7 @@
 				</div>
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()]" -->
 					<a href="form.php"
-						class="button primary"> <i class="bi bi-plus-lg"></i> Thêm
+						class="btn btn-primary"> <i class="bi bi-plus-lg"></i> Thêm
 						sách
 					</a>
 				
@@ -358,13 +358,13 @@
 			
 
 			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty books]" -->
-				<div class="empty-state panel">
+				<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4">
 					<i class="bi bi-search"></i>
 					<h3>Không tìm thấy sách nào</h3>
 					<p>Thử một từ khóa khác hoặc xóa bộ lọc.</p>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword or not empty selectedCat or availableOnly]" -->
 						<a href="../books/index.php"
-							class="button secondary"> Xóa bộ lọc </a>
+							class="btn btn-outline-secondary"> Xóa bộ lọc </a>
 					
 				</div>
 			
@@ -486,16 +486,16 @@
     var actionContainer = document.getElementById('modalActionContainer');
     actionContainer.innerHTML = '';
     if (borrowed) {
-      actionContainer.innerHTML = '<button type="button" class="button primary" disabled style="flex:1;"><i class="bi bi-bookmark-check"></i> Bạn đang mượn cuốn sách này</button>';
+      actionContainer.innerHTML = '<button type="button" class="btn btn-primary" disabled style="flex:1;"><i class="bi bi-bookmark-check"></i> Bạn đang mượn cuốn sách này</button>';
     } else if (available <= 0) {
-      actionContainer.innerHTML = '<button type="button" class="button primary" disabled style="flex:1;"><i class="bi bi-bookmark-plus"></i> Tạm hết bản</button>';
+      actionContainer.innerHTML = '<button type="button" class="btn btn-primary" disabled style="flex:1;"><i class="bi bi-bookmark-plus"></i> Tạm hết bản</button>';
     } else if (isLoggedIn) {
       actionContainer.innerHTML = '<form action="' + ctxPath + '/borrow/request" method="post" style="flex:1;display:flex;margin:0;">' +
         '<input type="hidden" name="bookId" value="' + id + '"/>' +
-        '<button type="submit" class="button primary" style="width:100%;"><i class="bi bi-bookmark-plus"></i> Mượn sách ngay</button>' +
+        '<button type="submit" class="btn btn-primary" style="width:100%;"><i class="bi bi-bookmark-plus"></i> Mượn sách ngay</button>' +
         '</form>';
     } else {
-      actionContainer.innerHTML = '<a href="' + ctxPath + '/login" class="button primary" style="flex:1;"><i class="bi bi-box-arrow-in-right"></i> Đăng nhập để mượn sách</a>';
+      actionContainer.innerHTML = '<a href="' + ctxPath + '/login" class="btn btn-primary" style="flex:1;"><i class="bi bi-box-arrow-in-right"></i> Đăng nhập để mượn sách</a>';
     }
 
     if (canManageBooks) {
@@ -519,7 +519,7 @@
   });
 </script>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
