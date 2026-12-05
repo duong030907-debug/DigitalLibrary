@@ -198,75 +198,6 @@ a {
   transform: rotate(-15deg);
   opacity: .7;
 }
-.filter-panel {
-  display: flex;
-  align-items: center;
-  padding: 15px 18px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  background: white;
-  gap: 19px;
-  box-shadow: 0 2px 4px #233b5b02;
-}
-.search-field {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  background: #f8fafc;
-  border: 1px solid #e5eaf1;
-  border-radius: 6px;
-  padding: 0 13px;
-  flex: 1;
-  height: 41px;
-  color: #8d9ab0;
-  margin: 0;
-}
-.search-field>.bi {
-  font-size: 14px;
-}
-.search-field input {
-  border: 0;
-  background: transparent;
-  outline: none;
-  box-shadow: none;
-  width: 100%;
-  height: 100%;
-  font-size: 11px;
-  color: #334765;
-}
-.search-field input::placeholder {
-  color: #9ba6b6;
-}
-.search-field:focus-within {
-  border-color: #83a7ee;
-}
-.search-field button {
-  color: #8a96a8;
-  padding: 0;
-}
-.filter-divider {
-  width: 1px;
-  height: 27px;
-  background: var(--border);
-}
-.select-field {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  color: #8290a6;
-  min-width: 220px;
-  margin: 0;
-}
-.select-field input, .select-field select {
-  border: 0;
-  background: white;
-  padding: 8px 10px 8px 2px;
-  width: 100%;
-  font-size: 11px;
-  color: #64748a;
-  outline: none;
-  box-shadow: none;
-}
 .availability-toggle {
   display: flex;
   align-items: center;
@@ -1563,9 +1494,6 @@ a {
   .summary-stat {
     min-width: 105px;
   }
-  .select-field {
-    min-width: 180px;
-  }
   .loan-grid {
     grid-template-columns: 1fr;
   }
@@ -1613,16 +1541,6 @@ a {
   }
   .books-grid, .documents-grid {
     grid-template-columns: 1fr;
-  }
-  .filter-panel {
-    flex-wrap: wrap;
-  }
-  .search-field {
-    width: 100%;
-    flex: auto;
-  }
-  .filter-divider {
-    display: none;
   }
   .detail-modal {
     display: block;
