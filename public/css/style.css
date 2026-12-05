@@ -15,35 +15,6 @@ a {
   color: inherit;
   text-decoration: none;
 }
-.header {
-  height: 82px;
-  background: #fff;
-  border-bottom: 1px solid var(--border);
-  position: relative;
-  z-index: 20;
-}
-.nav-container {
-  max-width: 1320px;
-  padding: 0 40px;
-  margin: auto;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  gap: 45px;
-}
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  white-space: nowrap;
-  font-size: 19px;
-  font-weight: 750;
-  letter-spacing: -.7px;
-  color: #203b66;
-}
-.brand-light {
-  font-weight: 450;
-}
 .brand-icon {
   width: 40px;
   height: 40px;
@@ -62,20 +33,6 @@ a {
   height: 100%;
   gap: 6px;
   flex: 1;
-}
-.nav-link {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #728096;
-  padding: 12px 13px;
-  border-radius: 7px;
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
-}
-.nav-link>.bi {
-  font-size: 15px;
 }
 .nav-link.active {
   background: #edf3ff;
@@ -104,19 +61,6 @@ a {
 .dropdown {
   position: relative;
 }
-.account {
-  margin-left: auto;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.account-button {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  padding: 0;
-  color: #263b5b;
-}
 .avatar {
   display: inline-flex;
   align-items: center;
@@ -139,26 +83,6 @@ a {
 .avatar.pale {
   background: #f0f4ff;
   color: #4c74b9;
-}
-.account-info {
-  text-align: left;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  white-space: nowrap;
-}
-.account-info strong {
-  font-size: 11px;
-  font-weight: 600;
-}
-.account-info small {
-  font-size: 9px;
-  color: #8792a5;
-}
-.account-button>.bi {
-  font-size: 9px;
-  margin-left: 4px;
-  color: #7a879b;
 }
 .dropdown-menu {
   position: absolute;
@@ -194,9 +118,6 @@ a {
 .dropdown-menu a:hover, .dropdown-menu>button:hover {
   background: #f0f5ff;
   color: var(--primary);
-}
-.mobile-toggle {
-  display: none;
 }
 .eyebrow {
   font-size: 9px;
@@ -1668,24 +1589,6 @@ a {
 }
 @media ( max-width :1150px) {
 
-  .nav-container {
-    gap: 22px;
-    padding: 0 25px;
-  }
-  .nav-link {
-    padding: 11px 9px;
-    font-size: 11px;
-    gap: 6px;
-  }
-  .brand {
-    font-size: 17px;
-  }
-  .account-info {
-    display: none;
-  }
-  .account-button {
-    gap: 5px;
-  }
   .summary-stat {
     min-width: 105px;
   }
@@ -1702,12 +1605,6 @@ a {
 }
 @media ( max-width :850px) {
 
-  .header {
-    height: 70px;
-  }
-  .nav-container {
-    gap: 13px;
-  }
   .books-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
@@ -1726,24 +1623,6 @@ a {
 }
 @media ( max-width :650px) {
 
-  .nav-container {
-    padding: 0 20px;
-    gap: 15px;
-  }
-  .brand {
-    font-size: 17px;
-    margin-right: auto;
-  }
-  .mobile-toggle {
-    display: block;
-    font-size: 23px;
-    color: #6a7f9f;
-    order: 3;
-    padding: 3px;
-  }
-  .account {
-    margin-left: 0;
-  }
   .main-nav {
     display: none;
     position: absolute;
