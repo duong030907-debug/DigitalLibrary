@@ -132,7 +132,7 @@
 
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty records]" -->
 					<div class="table-panel">
-						<table>
+						<table class="table table-hover align-middle mb-0">
 							<thead>
 								<tr>
 									<th>#</th>
