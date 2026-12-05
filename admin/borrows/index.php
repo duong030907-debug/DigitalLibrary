@@ -134,7 +134,7 @@
 					</div>
 					<div class="card p-3 admin-table-wrap">
 						<h3>Phiếu đang mượn / quá hạn</h3>
-						<table>
+						<table class="table table-hover align-middle mb-0">
 							<thead>
 								<tr>
 									<th>Người mượn</th>
@@ -183,7 +183,7 @@
 					</div>
 					<div class="card p-3 admin-table-wrap" style="margin-top: 16px">
 						<h3>Lịch sử mượn trả và tiền phạt</h3>
-						<table>
+						<table class="table table-hover align-middle mb-0">
 							<thead>
 								<tr>
 									<th>Người mượn</th>
