@@ -127,18 +127,18 @@
 						<a class="btn btn-outline-secondary" href="../../admin/books/index.php"><i class="bi bi-arrow-left"></i> Về danh mục</a>
 					</div>
 					<div class="card p-3" style="max-width:900px">
-						<form action="[PLACEHOLDER: pageContext.request.contextPath][PLACEHOLDER: empty editBook ? '/admin/books/create' : '/admin/books/'.concat(editBook.id).concat('/update')]" method="post" class="edit-form">
+						<form action="[PLACEHOLDER: pageContext.request.contextPath][PLACEHOLDER: empty editBook ? '/admin/books/create' : '/admin/books/'.concat(editBook.id).concat('/update')]" method="post" class="d-flex flex-column gap-3">
 							<div class="admin-form-grid">
-								<label class="wide">Tên sách *<input name="title" required value="[PLACEHOLDER: fn:escapeXml(editBook.title)]" placeholder="Tên sách" /></label>
-								<label>Tác giả *<input name="author" required value="[PLACEHOLDER: fn:escapeXml(editBook.author)]" placeholder="Tác giả" /></label>
-								<label>Thể loại<input name="category" value="[PLACEHOLDER: fn:escapeXml(editBook.category)]" placeholder="Thể loại" /></label>
-								<label>Nhà xuất bản<input name="publisher" value="[PLACEHOLDER: fn:escapeXml(editBook.publisher)]" /></label>
-								<label>Năm xuất bản<input type="number" name="publishYear" value="[PLACEHOLDER: editBook.publishYear]" /></label>
-								<label>Số lượng bản *<input type="number" name="totalCopies" min="1" required value="[PLACEHOLDER: empty editBook.totalCopies ? 1 : editBook.totalCopies]" /></label>
-								<label class="wide">Đường dẫn ảnh bìa<input type="url" name="imagePath" value="[PLACEHOLDER: fn:escapeXml(editBook.imagePath)]" placeholder="https://example.com/book-cover.jpg" /><small class="field-help">Để trống để dùng bìa mặc định.</small></label>
-								<label class="wide">Mô tả<textarea name="description" rows="4">[PLACEHOLDER: editBook.description]</textarea></label>
+								<label class="wide d-flex flex-column gap-2 small">Tên sách *<input class="form-control" name="title" required value="[PLACEHOLDER: fn:escapeXml(editBook.title)]" placeholder="Tên sách" /></label>
+								<label class="d-flex flex-column gap-2 small">Tác giả *<input class="form-control" name="author" required value="[PLACEHOLDER: fn:escapeXml(editBook.author)]" placeholder="Tác giả" /></label>
+								<label class="d-flex flex-column gap-2 small">Thể loại<input class="form-control" name="category" value="[PLACEHOLDER: fn:escapeXml(editBook.category)]" placeholder="Thể loại" /></label>
+								<label class="d-flex flex-column gap-2 small">Nhà xuất bản<input class="form-control" name="publisher" value="[PLACEHOLDER: fn:escapeXml(editBook.publisher)]" /></label>
+								<label class="d-flex flex-column gap-2 small">Năm xuất bản<input class="form-control" type="number" name="publishYear" value="[PLACEHOLDER: editBook.publishYear]" /></label>
+								<label class="d-flex flex-column gap-2 small">Số lượng bản *<input class="form-control" type="number" name="totalCopies" min="1" required value="[PLACEHOLDER: empty editBook.totalCopies ? 1 : editBook.totalCopies]" /></label>
+								<label class="wide d-flex flex-column gap-2 small">Đường dẫn ảnh bìa<input class="form-control" type="url" name="imagePath" value="[PLACEHOLDER: fn:escapeXml(editBook.imagePath)]" placeholder="https://example.com/book-cover.jpg" /><small class="field-help">Để trống để dùng bìa mặc định.</small></label>
+								<label class="wide d-flex flex-column gap-2 small">Mô tả<textarea class="form-control" name="description" rows="4">[PLACEHOLDER: editBook.description]</textarea></label>
 							</div>
-							<div class="form-actions">
+							<div class="d-flex justify-content-end gap-2 mt-3">
 								<a class="btn btn-outline-secondary" href="../../admin/books/index.php">Hủy</a>
 								<button class="btn btn-primary" type="submit"><i class="bi bi-check-lg"></i> [PLACEHOLDER: empty editBook ? 'Thêm sách' : 'Lưu thay đổi']</button>
 							</div>
@@ -146,8 +146,8 @@
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty editBook]" -->
 							<hr style="border:0;border-top:1px solid var(--border);margin:24px 0" />
 							<h3>Ảnh bìa: [PLACEHOLDER: editBook.title]</h3>
-							<form action="[PLACEHOLDER: pageContext.request.contextPath]/books/[PLACEHOLDER: editBook.id]/cover" method="post" enctype="multipart/form-data" class="edit-form">
-								<label>Chọn ảnh bìa<input type="file" name="file" accept="image/*" required /></label>
+							<form action="[PLACEHOLDER: pageContext.request.contextPath]/books/[PLACEHOLDER: editBook.id]/cover" method="post" enctype="multipart/form-data" class="d-flex flex-column gap-3">
+								<label class="d-flex flex-column gap-2 small">Chọn ảnh bìa<input class="form-control" type="file" name="file" accept="image/*" required /></label>
 								<button class="btn btn-outline-secondary" type="submit"><i class="bi bi-image"></i> Tải ảnh bìa lên</button>
 							</form>
 						
