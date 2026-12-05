@@ -21,7 +21,7 @@
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
+				<a class="brand" href="../books/index.php"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -30,19 +30,19 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
+					<a href="../books/index.php" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
+						href="../documents/index.php"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
+						<a href="../borrow/active.php"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
+						<a href="../borrow/history.php"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
+							<a href="../admin/dashboard.php"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
 						
@@ -58,16 +58,16 @@
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
+								<a href="../auth/profile.php"><i
 									class="bi bi-person"></i>Tài khoản</a><a
 									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
 						
 						<!-- PLACEHOLDER: otherwise -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
+							<a href="../auth/login.php"
 								class="button light">Đăng nhập</a>
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
+							<a href="../auth/register.php"
 								class="button primary">Đăng ký</a>
 						
 					
@@ -127,14 +127,14 @@
 
 			<!-- Bộ lọc & Tìm kiếm -->
 			<div class="filter-panel">
-				<form action="[PLACEHOLDER: pageContext.request.contextPath]/books" method="get"
+				<form action="../books/index.php" method="get"
 					class="search-field">
 					<i class="bi bi-search"></i> <input type="text" name="keyword"
 						aria-label="Tìm sách"
 						placeholder="Tìm theo tên sách hoặc tác giả..."
 						value="[PLACEHOLDER: fn:escapeXml(keyword)]" />
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
+						<a href="../books/index.php"
 							aria-label="Xóa tìm kiếm"
 							style="color: #8a96a8; display: inline-flex;"> <i
 							class="bi bi-x"></i>
@@ -144,7 +144,7 @@
 
 				<div class="filter-divider"></div>
 
-				<form action="[PLACEHOLDER: pageContext.request.contextPath]/books" method="get"
+				<form action="../books/index.php" method="get"
 					class="select-field">
 					<i class="bi bi-funnel"></i> <input type="text" name="category"
 						aria-label="Lọc theo danh mục"
@@ -167,7 +167,7 @@
 				<p>
 					Tìm thấy <strong>[PLACEHOLDER: fn:length(books)] cuốn sách</strong>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword or not empty selectedCat or availableOnly]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
+						<a href="../books/index.php"
 							class="text-button"> Xóa bộ lọc <i class="bi bi-x"></i>
 						</a>
 					
@@ -339,7 +339,7 @@
 											</form>
 										
 										<!-- PLACEHOLDER: otherwise -->
-											<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
+											<a href="../auth/login.php"
 												class="borrow-button"> <i class="bi bi-bookmark-plus"></i>
 												Mượn sách
 											</a>
@@ -362,7 +362,7 @@
 					<h3>Không tìm thấy sách nào</h3>
 					<p>Thử một từ khóa khác hoặc xóa bộ lọc.</p>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty keyword or not empty selectedCat or availableOnly]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
+						<a href="../books/index.php"
 							class="button secondary"> Xóa bộ lọc </a>
 					
 				</div>

@@ -39,12 +39,12 @@
 		
 
 		<main class="auth-main">
-			<a class="auth-back" href="[PLACEHOLDER: pageContext.request.contextPath]/books">
+			<a class="auth-back" href="../books/index.php">
 				<i class="bi bi-arrow-left"></i> Quay về trang chủ
 			</a>
 
 			<section class="auth-card">
-				<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
+				<a href="../books/index.php"
 					class="auth-brand"> <span class="brand-icon"> <i
 						class="bi bi-book-half"></i>
 				</span> Thư Viện Sách
@@ -53,7 +53,7 @@
 				<h1>Bắt đầu hành trình tri thức</h1>
 				<p>Tạo tài khoản mới và khám phá thư viện.</p>
 
-				<form action="[PLACEHOLDER: pageContext.request.contextPath]/register"
+				<form action="../auth/register.php"
 					method="post">
 					<label> Họ và tên <input type="text" name="fullName"
 						required placeholder="Nguyễn Văn A" autocomplete="name" />
@@ -75,7 +75,7 @@
 				</form>
 
 				<div class="auth-switch">
-					Đã có tài khoản? <a href="[PLACEHOLDER: pageContext.request.contextPath]/login">Đăng
+					Đã có tài khoản? <a href="../auth/login.php">Đăng
 						nhập</a>
 				</div>
 

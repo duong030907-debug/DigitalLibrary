@@ -23,7 +23,7 @@
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
+				<a class="brand" href="../../books/index.php"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -32,19 +32,19 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
+					<a href="../../books/index.php" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
+						href="../../documents/index.php"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
+						<a href="../../borrow/active.php"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
+						<a href="../../borrow/history.php"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
+							<a href="../../admin/dashboard.php"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
 						
@@ -60,16 +60,16 @@
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
+								<a href="../../auth/profile.php"><i
 									class="bi bi-person"></i>Tài khoản</a><a
 									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
 						
 						<!-- PLACEHOLDER: otherwise -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
+							<a href="../../auth/login.php"
 								class="button light">Đăng nhập</a>
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
+							<a href="../../auth/register.php"
 								class="button primary">Đăng ký</a>
 						
 					
@@ -82,32 +82,32 @@
 				<div class="admin-sidebar-label">WORKSPACE</div>
 				<a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'overview' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin"><i
+					href="../../admin/dashboard.php"><i
 					class="bi bi-grid-1x2"></i><span>Tổng quan</span></a>
 				<div class="admin-sidebar-label">QUẢN LÝ THƯ VIỆN</div>
 				<a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'books' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books"><i
+					href="../../admin/borrows/index.php"><i
 					class="bi bi-book"></i><span>Kho sách</span></a> <a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'borrowing' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing"><i
+					href="../../admin/borrows/index.php"><i
 					class="bi bi-arrow-left-right"></i><span>Mượn và trả</span>
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: overdueCount gt 0]" -->
 						<span class="admin-side-count">[PLACEHOLDER: overdueCount]</span>
 					</a> <a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'users' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users"><i
+					href="../../admin/users/index.php"><i
 					class="bi bi-people"></i><span>Người dùng</span></a> <a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'documents' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents"><i
+					href="../../admin/documents/index.php"><i
 					class="bi bi-file-earmark-text"></i><span>Tài liệu số</span></a>
 				<div class="admin-sidebar-label">PHÂN TÍCH</div>
 				<a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'reports' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/reports"><i
+					href="../../admin/reports.php"><i
 					class="bi bi-graph-up-arrow"></i><span>Báo cáo</span></a>
 				<div class="admin-sidebar-bottom">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"><i
+					<a href="../../books/index.php"><i
 						class="bi bi-arrow-left"></i> Về trang thư viện</a>
 				</div>
 			</aside>
@@ -115,46 +115,12 @@
 				<div class="admin-content-top">
 					<div>
 						<span class="eyebrow">LIBRARY CONTROL CENTER</span>
-						<h1>Kho sách</h1>
-						<p>Quản lý danh mục sách trong thư viện.</p>
+						<h1>Phiếu Mượn</h1>
+						<p>[PLACEHOLDER: empty editBook ? 'Nhập thông tin để thêm đầu sách vào thư viện.' : 'Cập nhật thông tin đầu sách trong thư viện.']</p>
 					</div>
-					<div class="admin-actions">
-						<a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books/new"><i class="bi bi-plus-lg"></i> Thêm sách</a>
-						<span class="pill blue"><i class="bi bi-shield-check"></i> [PLACEHOLDER: account.role]</span>
-					</div>
+					<span class="pill blue"><i class="bi bi-shield-check"></i> [PLACEHOLDER: account.role]</span>
 				</div>
-				<section id="books" class="admin-section">
-					<div class="admin-section-head">
-						<div>
-							<div class="eyebrow">DANH MỤC SÁCH</div>
-							<h2>Danh mục hiện có</h2>
-							<p>Toàn bộ đầu sách đang được quản lý trong hệ thống.</p>
-						</div>
-						<span class="pill blue">[PLACEHOLDER: fn:length(books)] đầu sách</span>
-					</div>
-					<div class="admin-panel">
-						<div class="admin-table-wrap">
-							<table>
-								<thead><tr><th style="width:34%">Tên sách</th><th>Tác giả</th><th>Thể loại</th><th>Tồn kho</th><th class="align-right">Thao tác</th></tr></thead>
-								<tbody>
-									<!-- PLACEHOLDER: forEachvar="b" items="[PLACEHOLDER: books]" -->
-										<tr>
-										<td><div class="admin-book-title">[PLACEHOLDER: b.title]</div><div class="admin-mini">Mã sách #[PLACEHOLDER: b.id]</div></td>
-										<td>[PLACEHOLDER: b.author]</td>
-										<td>[PLACEHOLDER: empty b.category ? 'Chưa phân loại' : b.category]</td>
-										<td>[PLACEHOLDER: b.availableCopies]/[PLACEHOLDER: b.totalCopies]</td>
-										<td class="align-right"><div class="admin-actions">
-											<a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books/[PLACEHOLDER: b.id]/edit">Sửa</a>
-											<form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/books/[PLACEHOLDER: b.id]/delete" method="post" onsubmit="return confirm('Xóa sách này?')"><button class="icon-button danger" type="submit" title="Xóa"><i class="bi bi-trash"></i></button></form>
-										</div></td>
-									</tr>
-									
-									<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty books]" --><tr><td colspan="5" class="admin-empty">Chưa có sách. Hãy thêm đầu sách đầu tiên.</td></tr>
-								</tbody>
-							</table>
-						</div>
-					</div>
-				</section>
+				<section class="admin-section"><div class="admin-section-head"><div><div class="eyebrow">LƯU HÀNH SÁCH</div><h2>[PLACEHOLDER: empty editBorrow ? 'Tạo phiếu mượn' : 'Sửa phiếu mượn #'.concat(editBorrow.id)]</h2></div><a class="button secondary" href="../../admin/borrows/index.php">Quay lại danh sách</a></div><div class="admin-panel"><!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty editBorrow]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/create" method="post" class="edit-form"><div class="admin-form-grid"><label>Người mượn<select name="accountId" required><!-- PLACEHOLDER: forEachvar="u" items="[PLACEHOLDER: users]" --><!-- PLACEHOLDER: iftest="[PLACEHOLDER: u.active and not u.admin]" --><option value="[PLACEHOLDER: u.id]">[PLACEHOLDER: u.fullName] (@[PLACEHOLDER: u.username])</option></select></label><label>Sách<select name="bookId" required><!-- PLACEHOLDER: forEachvar="b" items="[PLACEHOLDER: books]" --><!-- PLACEHOLDER: iftest="[PLACEHOLDER: b.availableCopies gt 0]" --><option value="[PLACEHOLDER: b.id]">[PLACEHOLDER: b.title] — còn [PLACEHOLDER: b.availableCopies]</option></select></label><label class="wide">Ghi chú<input name="notes" /></label></div><button class="button primary" type="submit">Tạo phiếu mượn</button></form><!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty editBorrow]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: editBorrow.id]/update" method="post" class="edit-form"><label>Hạn trả<input type="date" name="dueDate" required value="[PLACEHOLDER: editBorrow.dueDate]" /></label><label>Ghi chú<input name="notes" value="[PLACEHOLDER: fn:escapeXml(editBorrow.notes)]" /></label><div class="form-actions"><button class="button primary" type="submit">Lưu thay đổi</button></div></form></div></section>
 			</div>
 			</div>
 		</main>

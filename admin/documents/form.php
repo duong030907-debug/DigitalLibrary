@@ -23,7 +23,7 @@
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
+				<a class="brand" href="../../books/index.php"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -32,19 +32,19 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
+					<a href="../../books/index.php" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
+						href="../../documents/index.php"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
+						<a href="../../borrow/active.php"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
+						<a href="../../borrow/history.php"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
+							<a href="../../admin/dashboard.php"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
 						
@@ -60,16 +60,16 @@
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
+								<a href="../../auth/profile.php"><i
 									class="bi bi-person"></i>Tài khoản</a><a
 									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
 						
 						<!-- PLACEHOLDER: otherwise -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
+							<a href="../../auth/login.php"
 								class="button light">Đăng nhập</a>
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
+							<a href="../../auth/register.php"
 								class="button primary">Đăng ký</a>
 						
 					
@@ -82,29 +82,32 @@
 				<div class="admin-sidebar-label">WORKSPACE</div>
 				<a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'overview' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin"><i
+					href="../../admin/dashboard.php"><i
 					class="bi bi-grid-1x2"></i><span>Tổng quan</span></a>
 				<div class="admin-sidebar-label">QUẢN LÝ THƯ VIỆN</div>
 				<a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'books' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/books"><i
-					class="bi bi-book"></i><span>Kho sách</span></a><a
+					href="../../admin/documents/index.php"><i
+					class="bi bi-book"></i><span>Kho sách</span></a> <a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'borrowing' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing"><i
-					class="bi bi-arrow-left-right"></i><span>Mượn và trả</span></a><a
+					href="../../admin/borrows/index.php"><i
+					class="bi bi-arrow-left-right"></i><span>Mượn và trả</span>
+				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: overdueCount gt 0]" -->
+						<span class="admin-side-count">[PLACEHOLDER: overdueCount]</span>
+					</a> <a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'users' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/users"><i
-					class="bi bi-people"></i><span>Người dùng</span></a><a
+					href="../../admin/users/index.php"><i
+					class="bi bi-people"></i><span>Người dùng</span></a> <a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'documents' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents"><i
+					href="../../admin/documents/index.php"><i
 					class="bi bi-file-earmark-text"></i><span>Tài liệu số</span></a>
 				<div class="admin-sidebar-label">PHÂN TÍCH</div>
 				<a
 					class="admin-side-link [PLACEHOLDER: activeAdminPage eq 'reports' ? 'active' : '']"
-					href="[PLACEHOLDER: pageContext.request.contextPath]/admin/reports"><i
+					href="../../admin/reports.php"><i
 					class="bi bi-graph-up-arrow"></i><span>Báo cáo</span></a>
 				<div class="admin-sidebar-bottom">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"><i
+					<a href="../../books/index.php"><i
 						class="bi bi-arrow-left"></i> Về trang thư viện</a>
 				</div>
 			</aside>
@@ -112,66 +115,13 @@
 				<div class="admin-content-top">
 					<div>
 						<span class="eyebrow">LIBRARY CONTROL CENTER</span>
-						<h1>Tài liệu số</h1>
-						<p>Quản lý và theo dõi hoạt động thư viện.</p>
+						<h1>Tài Liệu Số</h1>
+						<p>[PLACEHOLDER: empty editBook ? 'Nhập thông tin để thêm đầu sách vào thư viện.' : 'Cập nhật thông tin đầu sách trong thư viện.']</p>
 					</div>
-					<span class="pill blue"><i class="bi bi-shield-check"></i>
-						[PLACEHOLDER: account.role]</span>
+					<span class="pill blue"><i class="bi bi-shield-check"></i> [PLACEHOLDER: account.role]</span>
 				</div>
-				<section id="documents" class="admin-section">
-					<div class="admin-section-head">
-						<div>
-							<div class="eyebrow">TÀI NGUYÊN SỐ</div>
-							<h2>Quản lý tài liệu số</h2>
-							<p>Đăng tải và quản lý tài liệu PDF, DOC, DOCX (tối đa 50
-								MB).</p>
-						</div>
-						<span class="pill blue">[PLACEHOLDER: fn:length(documents)] tài liệu</span>
-					</div>
-							<div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/new">Upload tài liệu</a></div><div class="admin-panel admin-table-wrap">
-							<h3>Tài liệu đã đăng</h3>
-							<table>
-								<thead>
-									<tr>
-										<th>Tài liệu</th>
-										<th>Lượt tải</th>
-										<th></th>
-									</tr>
-								</thead>
-								<tbody>
-									<!-- PLACEHOLDER: forEachvar="d" items="[PLACEHOLDER: documents]" -->
-										<tr>
-											<td><strong>[PLACEHOLDER: d.title]</strong>
-											<div class="admin-mini">
-													[PLACEHOLDER: d.fileName]
-													·
-													[PLACEHOLDER: d.documentType]
-												</div></td>
-											<td>[PLACEHOLDER: d.downloadCount]</td>
-											<td><div class="admin-actions">
-													<a class="text-button"
-														href="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/[PLACEHOLDER: d.id]/edit">Sửa</a><a class="text-button" href="[PLACEHOLDER: pageContext.request.contextPath]/documents/download/[PLACEHOLDER: d.id]"
-														target="_blank">Mở</a>
-													<form method="post"
-														action="[PLACEHOLDER: pageContext.request.contextPath]/documents/delete/[PLACEHOLDER: d.id]"
-														onsubmit="return confirm('Xóa tài liệu này?')">
-														<button class="icon-button danger" type="submit">
-															<i class="bi bi-trash"></i>
-														</button>
-													</form>
-												</div></td>
-										</tr>
-									
-									<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty documents]" -->
-										<tr>
-											<td colspan="3" class="admin-empty">Chưa có tài liệu.</td>
-										</tr>
-									
-								</tbody>
-							</table>
-						</div>
-					
-				</section>
+				<section class="admin-section"><div class="admin-section-head"><div><div class="eyebrow">TÀI NGUYÊN SỐ</div><h2>[PLACEHOLDER: empty editDocument ? 'Upload tài liệu mới' : 'Sửa tài liệu']</h2></div><a class="button secondary" href="../../admin/documents/index.php">Quay lại danh sách</a></div><div class="admin-panel" style="max-width:900px"><!-- PLACEHOLDER: choose --><!-- PLACEHOLDER: whentest="[PLACEHOLDER: not empty editDocument]" --><form action="[PLACEHOLDER: pageContext.request.contextPath]/admin/documents/[PLACEHOLDER: editDocument.id]/update" method="post" enctype="multipart/form-data" class="edit-form"><label>Tiêu đề *<input name="title" required value="[PLACEHOLDER: fn:escapeXml(editDocument.title)]" /></label><div class="form-row"><label>Tác giả<input name="author" value="[PLACEHOLDER: fn:escapeXml(editDocument.author)]" /></label><label>Loại tài liệu<select name="documentType"><option value="TEXTBOOK" [PLACEHOLDER: editDocument.documentType eq 'TEXTBOOK' ? 'selected' : '']>Giáo trình</option><option value="THESIS" [PLACEHOLDER: editDocument.documentType eq 'THESIS' ? 'selected' : '']>Luận văn / Báo cáo</option><option value="OTHER" [PLACEHOLDER: editDocument.documentType eq 'OTHER' ? 'selected' : '']>Khác</option></select></label></div><label>Mô tả<textarea name="description" rows="3">[PLACEHOLDER: editDocument.description]</textarea></label><label>Thay file (không bắt buộc)<input type="file" name="file" accept=".pdf,.doc,.docx" /><small>Để trống để giữ file hiện tại: [PLACEHOLDER: editDocument.fileName]</small></label><button class="button primary" type="submit">Lưu tài liệu</button></form><!-- PLACEHOLDER: otherwise --><form action="[PLACEHOLDER: pageContext.request.contextPath]/documents/upload" method="post" enctype="multipart/form-data" class="edit-form"><label>File tài liệu *<input type="file" name="file" accept=".pdf,.doc,.docx" required /><small>PDF, DOC, DOCX — tối đa 50 MB</small></label><label>Tiêu đề *<input name="title" required placeholder="Tên tài liệu" /></label><div class="form-row"><label>Tác giả<input name="author" /></label><label>Loại tài liệu<select name="documentType"><option value="TEXTBOOK">Giáo trình</option><option value="THESIS">Luận văn / Báo cáo</option><option value="OTHER">Khác</option></select></label></div><label>Mô tả<textarea name="description" rows="3"></textarea></label><button class="button primary" type="submit"><i class="bi bi-cloud-upload"></i> Upload tài liệu</button></form></div></section>
+			</div>
 			</div>
 		</main>
 		<footer class="footer">

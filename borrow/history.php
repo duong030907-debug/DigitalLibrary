@@ -22,7 +22,7 @@
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books"><span
+				<a class="brand" href="../books/index.php"><span
 					class="brand-icon"><i class="bi bi-book-half"></i></span><span>Thư
 						Viện<span class="brand-light"> Sách</span>
 				</span></a>
@@ -31,19 +31,19 @@
 					<i class="bi bi-list"></i>
 				</button>
 				<nav class="main-nav" id="mainNav">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books" class="nav-link"><i
+					<a href="../books/index.php" class="nav-link"><i
 						class="bi bi-journals"></i>Sách</a><a
-						href="[PLACEHOLDER: pageContext.request.contextPath]/documents"
+						href="../documents/index.php"
 						class="nav-link"><i class="bi bi-file-earmark-text"></i>Tài
 						liệu số</a>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
+						<a href="../borrow/active.php"
 							class="nav-link"><i class="bi bi-bookmark-check"></i>Đang
 							mượn</a>
-						<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/history"
+						<a href="../borrow/history.php"
 							class="nav-link"><i class="bi bi-clock-history"></i>Lịch sử</a>
 						<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser.canManage()]" -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/admin"
+							<a href="../admin/dashboard.php"
 								class="nav-link"><i class="bi bi-grid"></i>Trung tâm quản
 								trị</a>
 						
@@ -59,16 +59,16 @@
 									class="bi bi-chevron-down"></i>
 							</button>
 							<div class="dropdown-menu right" id="accountDropdown">
-								<a href="[PLACEHOLDER: pageContext.request.contextPath]/profile"><i
+								<a href="../auth/profile.php"><i
 									class="bi bi-person"></i>Tài khoản</a><a
 									href="[PLACEHOLDER: pageContext.request.contextPath]/logout"><i
 									class="bi bi-box-arrow-right"></i>Đăng xuất</a>
 							</div>
 						
 						<!-- PLACEHOLDER: otherwise -->
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/login"
+							<a href="../auth/login.php"
 								class="button light">Đăng nhập</a>
-							<a href="[PLACEHOLDER: pageContext.request.contextPath]/register"
+							<a href="../auth/register.php"
 								class="button primary">Đăng ký</a>
 						
 					
@@ -87,7 +87,7 @@
 					<h1>Lịch sử mượn sách</h1>
 					<p>Nhìn lại những cuốn sách đã đồng hành cùng bạn.</p>
 				</div>
-				<a href="[PLACEHOLDER: pageContext.request.contextPath]/borrow/active"
+				<a href="../borrow/active.php"
 					class="button secondary"> <i class="bi bi-bookmark-check"></i>
 					Sách đang mượn
 				</a>
@@ -174,7 +174,7 @@
 					<i class="bi bi-clock-history"></i>
 					<h3>Chưa có lịch sử mượn nào</h3>
 					<p>Những cuốn sách bạn mượn sẽ được lưu lại tại đây.</p>
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
+					<a href="../books/index.php"
 						class="button primary"> Khám phá kho sách </a>
 				</div>
 			

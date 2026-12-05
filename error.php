@@ -18,12 +18,12 @@
 	<div class="app">
 		<header class="header">
 			<div class="nav-container">
-				<a class="brand" href="[PLACEHOLDER: pageContext.request.contextPath]/books">Thư
+				<a class="brand" href="books/index.php">Thư
 					Viện Sách</a>
 				<nav class="main-nav">
-					<a class="nav-link" href="[PLACEHOLDER: pageContext.request.contextPath]/books">Sách</a><a
+					<a class="nav-link" href="books/index.php">Sách</a><a
 						class="nav-link"
-						href="[PLACEHOLDER: pageContext.request.contextPath]/documents">Tài liệu
+						href="documents/index.php">Tài liệu
 						số</a>
 				</nav>
 			</div>
@@ -49,7 +49,7 @@
 					[PLACEHOLDER: errorMessage]
 				</p>
 				<div style="display: flex; gap: 12px; margin-top: 8px;">
-					<a href="[PLACEHOLDER: pageContext.request.contextPath]/books"
+					<a href="books/index.php"
 						class="button primary"> <i class="bi bi-house-door"></i> Về
 						trang chủ
 					</a>
