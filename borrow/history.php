@@ -20,7 +20,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -68,28 +68,28 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Lịch sử</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">HÀNH TRÌNH TRI THỨC</div>
 					<h1>Lịch sử mượn sách</h1>
 					<p>Nhìn lại những cuốn sách đã đồng hành cùng bạn.</p>
 				</div>
 				<a href="../borrow/active.php"
-					class="button secondary"> <i class="bi bi-bookmark-check"></i>
+					class="btn btn-outline-secondary"> <i class="bi bi-bookmark-check"></i>
 					Sách đang mượn
 				</a>
 			</div>
@@ -155,7 +155,7 @@
 													action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/pay-fine/[PLACEHOLDER: r.id]"
 													method="post" style="margin: 0; display: inline;"
 													onsubmit="return confirm('Xác nhận thanh toán tiền phạt?')">
-													<button type="submit" class="button soft"
+													<button type="submit" class="btn btn-light text-primary"
 														style="min-height: 30px; padding: 5px 10px;">
 														<i class="bi bi-cash-coin"></i> Nộp phạt
 													</button>
@@ -171,17 +171,17 @@
 			
 
 			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty records]" -->
-				<div class="empty-state panel">
+				<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4">
 					<i class="bi bi-clock-history"></i>
 					<h3>Chưa có lịch sử mượn nào</h3>
 					<p>Những cuốn sách bạn mượn sẽ được lưu lại tại đây.</p>
 					<a href="../books/index.php"
-						class="button primary"> Khám phá kho sách </a>
+						class="btn btn-primary"> Khám phá kho sách </a>
 				</div>
 			
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
