@@ -44,7 +44,7 @@
 				<i class="bi bi-arrow-left"></i> Quay về trang chủ
 			</a>
 
-			<section class="auth-card">
+			<section class="card shadow-sm p-4 w-100 mx-auto" style="max-width: 425px;">
 				<a href="../books/index.php"
 					class="auth-brand"> <span class="brand-icon"> <i
 						class="bi bi-book-half"></i>
