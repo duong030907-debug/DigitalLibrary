@@ -21,7 +21,7 @@
 	href="../../public/css/style.css?v=20261129-admin-layout">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../../books/index.php"><span
@@ -69,9 +69,9 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
@@ -132,7 +132,7 @@
 						</div>
 						<span class="pill blue">[PLACEHOLDER: fn:length(users)] tài khoản</span>
 					</div>
-					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin]" --><div class="admin-actions" style="margin-bottom:16px"><a class="button primary" href="form.php">Tạo tài khoản</a></div><div class="admin-panel admin-table-wrap">
+					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: account.admin]" --><div class="admin-actions" style="margin-bottom:16px"><a class="btn btn-primary" href="form.php">Tạo tài khoản</a></div><div class="admin-panel admin-table-wrap">
 						<table>
 							<thead>
 								<tr>
@@ -153,7 +153,7 @@
 											</div></td>
 										<td>[PLACEHOLDER: empty u.email ? '—' : u.email]</td>
 										<td><span
-											class="pill [PLACEHOLDER: u.admin ? 'blue' : (u.librarian ? 'amber' : 'green')]">[PLACEHOLDER: u.role]</span></td>
+											class="pill [PLACEHOLDER: u.admin ? 'blue' : (u.librarian 'amber' 'green')]">[PLACEHOLDER: u.role]</span></td>
 										<td><span class="pill [PLACEHOLDER: u.active ? 'green' : 'gray']">[PLACEHOLDER: u.active ? 'Hoạt động' : 'Đã khóa']</span></td>
 										<td class="align-right"><div class="admin-actions">
 												<a class="text-button"
@@ -205,7 +205,7 @@
 				</section>
 			</div>
 		</main>
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
