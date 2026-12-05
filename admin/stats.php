@@ -290,7 +290,7 @@
 					</h2>
 					<span class="muted">[PLACEHOLDER: inventory['totalTitles']] đầu sách</span>
 				</div>
-				<table>
+				<table class="table table-hover align-middle mb-0">
 					<thead>
 						<tr>
 							<th>Chỉ tiêu</th>
