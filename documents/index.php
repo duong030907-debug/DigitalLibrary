@@ -20,7 +20,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -68,22 +68,22 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Tài
 					liệu số</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">THƯ VIỆN TRỰC TUYẾN</div>
 					<h1>Tài liệu số</h1>
@@ -92,7 +92,7 @@
 				</div>
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 					<a href="[PLACEHOLDER: pageContext.request.contextPath]/documents/upload"
-						class="button primary"> <i class="bi bi-cloud-arrow-up"></i>
+						class="btn btn-primary"> <i class="bi bi-cloud-arrow-up"></i>
 						Upload tài liệu
 					</a>
 				
@@ -188,7 +188,7 @@
 							<div class="document-actions">
 								<a
 									href="[PLACEHOLDER: pageContext.request.contextPath]/documents/download/[PLACEHOLDER: doc.id]"
-									class="button soft"> <i class="bi bi-download"></i> Tải
+									class="btn btn-light text-primary"> <i class="bi bi-download"></i> Tải
 									xuống / Xem
 								</a>
 							</div>
@@ -198,13 +198,13 @@
 			
 
 			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty documents]" -->
-				<div class="empty-state panel">
+				<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4">
 					<i class="bi bi-file-earmark-text"></i>
 					<h3>Chưa có tài liệu số nào</h3>
 					<p>Hãy là người đầu tiên chia sẻ tài liệu hữu ích lên thư viện.</p>
 					<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
 						<a href="[PLACEHOLDER: pageContext.request.contextPath]/documents/upload"
-							class="button primary"> <i class="bi bi-cloud-arrow-up"></i>
+							class="btn btn-primary"> <i class="bi bi-cloud-arrow-up"></i>
 							Upload tài liệu
 						</a>
 					
@@ -238,7 +238,7 @@
 			}
 		</script>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
