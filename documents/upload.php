@@ -103,20 +103,20 @@
 				</div>
 
 				<form action="[PLACEHOLDER: pageContext.request.contextPath]/documents/upload"
-					method="post" enctype="multipart/form-data" class="edit-form">
-					<label class="upload-field"> <i
+					method="post" enctype="multipart/form-data" class="d-flex flex-column gap-3">
+					<label class="upload-field d-flex flex-column gap-2 small"> <i
 						class="bi bi-cloud-arrow-up"></i> <span>Chọn file tài liệu
 							<span>*</span>
-					</span> <input type="file" name="file" required accept=".pdf,.doc,.docx" />
+					</span> <input class="form-control" type="file" name="file" required accept=".pdf,.doc,.docx" />
 						<small>Chấp nhận: PDF, DOC, DOCX &middot; Tối đa 50MB</small>
-					</label> <label> Tiêu đề tài liệu <span>*</span> <input type="text"
+					</label> <label class="d-flex flex-column gap-2 small"> Tiêu đề tài liệu <span>*</span> <input class="form-control" type="text"
 						name="title" required placeholder="Nhập tiêu đề tài liệu" />
 					</label>
 
-					<div class="form-row">
-						<label> Tác giả <input type="text" name="author"
+					<div class="row row-cols-1 row-cols-md-2 g-3">
+						<label class="d-flex flex-column gap-2 small"> Tác giả <input class="form-control" type="text" name="author"
 							placeholder="Tên tác giả / người biên soạn" />
-						</label> <label> Danh mục / Loại tài liệu <select
+						</label> <label class="d-flex flex-column gap-2 small"> Danh mục / Loại tài liệu <select class="form-select"
 							name="documentType">
 								<option value="TEXTBOOK">Giáo trình</option>
 								<option value="THESIS">Luận văn / Báo cáo</option>
@@ -125,11 +125,11 @@
 						</label>
 					</div>
 
-					<label> Mô tả <textarea name="description" rows="3"
+					<label class="d-flex flex-column gap-2 small"> Mô tả <textarea class="form-control" name="description" rows="3"
 							placeholder="Mô tả ngắn về nội dung tài liệu..."></textarea>
 					</label>
 
-					<div class="form-actions">
+					<div class="d-flex justify-content-end gap-2 mt-3">
 						<a href="../documents/index.php"
 							class="btn btn-outline-secondary">Hủy</a>
 						<button type="submit" class="btn btn-primary">
