@@ -21,7 +21,7 @@
 	href="../../public/css/style.css?v=20261129-admin-layout">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../../books/index.php"><span
@@ -69,9 +69,9 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
@@ -130,7 +130,7 @@
 							<p>Danh sách phiếu đang mở, quá hạn và toàn bộ lịch sử mượn
 								trả.</p>
 						</div>
-						<div class="admin-actions"><span class="pill [PLACEHOLDER: overdueCount gt 0 ? 'red' : 'green']">[PLACEHOLDER: overdueCount] quá hạn</span><a class="button primary" href="form.php">Tạo phiếu mượn</a></div>
+						<div class="admin-actions"><span class="pill [PLACEHOLDER: overdueCount gt 0 ? 'red' : 'green']">[PLACEHOLDER: overdueCount] quá hạn</span><a class="btn btn-primary" href="form.php">Tạo phiếu mượn</a></div>
 					</div>
 					<div class="admin-panel admin-table-wrap">
 						<h3>Phiếu đang mượn / quá hạn</h3>
@@ -167,7 +167,7 @@
 												action="[PLACEHOLDER: pageContext.request.contextPath]/admin/borrowing/[PLACEHOLDER: r.id]/delete" method="post"><button class="icon-button danger" type="submit" title="Xóa phiếu"><i class="bi bi-trash"></i></button></form><a class="text-button" href="form.php?id=[PLACEHOLDER: r.id]">Sửa</a><form action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: r.id]"
 												method="post"
 												onsubmit="return confirm('Xác nhận đã nhận lại sách?')">
-												<button class="button primary" type="submit">Xác
+												<button class="btn btn-primary" type="submit">Xác
 													nhận trả</button>
 											</form></td>
 									</tr>
@@ -248,7 +248,7 @@
 				</section>
 			</div>
 		</main>
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
