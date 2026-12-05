@@ -19,7 +19,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -67,35 +67,35 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Mượn
 					quá hạn</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">QUẢN LÝ MƯỢN TRẢ</div>
 					<h1>Danh sách mượn quá hạn</h1>
 					<p>Theo dõi những cuốn sách đã quá hạn cần được hoàn trả.</p>
 				</div>
 				<a href="../admin/stats.php"
-					class="button secondary"> <i class="bi bi-arrow-left"></i> Quay
+					class="btn btn-outline-secondary"> <i class="bi bi-arrow-left"></i> Quay
 					lại thống kê
 				</a>
 			</div>
 
 			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: empty records]" -->
-				<div class="empty-state panel">
+				<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4">
 					<i class="bi bi-check-circle"></i>
 					<h3>Không có sách nào đang quá hạn!</h3>
 					<p>Tất cả các lượt mượn đều đang trong thời hạn tiêu chuẩn.</p>
@@ -144,7 +144,7 @@
 												action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/return/[PLACEHOLDER: r.id]"
 												method="post" style="margin: 0; display: inline;"
 												onsubmit="return confirm('Xác nhận trả sách và tính phí phạt quá hạn?')">
-												<button type="submit" class="button primary"
+												<button type="submit" class="btn btn-primary"
 													style="min-height: 32px; padding: 6px 12px;">
 													<i class="bi bi-arrow-return-left"></i> Trả + tính phạt
 												</button>
@@ -159,7 +159,7 @@
 			
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
