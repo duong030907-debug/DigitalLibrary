@@ -231,10 +231,10 @@
 									<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.hasImage]" -->
 										<img
 											src="[PLACEHOLDER: not empty book.imagePath ? fn:escapeXml(book.imagePath) : pageContext.request.contextPath.concat('/books/').concat(book.id).concat('/cover')]"
-											class="book-cover-img" alt="[PLACEHOLDER: fn:escapeXml(book.title)]" />
+											class="book-cover-img bg-primary-subtle text-primary" alt="[PLACEHOLDER: fn:escapeXml(book.title)]" />
 									
 									<!-- PLACEHOLDER: otherwise -->
-										<div class="book-cover [PLACEHOLDER: coverStyle]">
+										<div class="book-cover [PLACEHOLDER: coverStyle] bg-primary-subtle text-primary">
 											<div class="cover-art"></div>
 											<div class="cover-top">
 												[PLACEHOLDER: book.author]
