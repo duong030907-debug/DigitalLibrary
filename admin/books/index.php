@@ -133,7 +133,7 @@
 						</div>
 						<span class="pill blue">[PLACEHOLDER: fn:length(books)] đầu sách</span>
 					</div>
-					<div class="admin-panel">
+					<div class="card p-3">
 						<div class="admin-table-wrap">
 							<table>
 								<thead><tr><th style="width:34%">Tên sách</th><th>Tác giả</th><th>Thể loại</th><th>Tồn kho</th><th class="align-right">Thao tác</th></tr></thead>
