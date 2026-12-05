@@ -19,7 +19,7 @@
 	href="../public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="../books/index.php"><span
@@ -67,37 +67,37 @@
 						
 						<!-- PLACEHOLDER: otherwise -->
 							<a href="../auth/login.php"
-								class="button light">Đăng nhập</a>
+								class="btn btn-light text-primary">Đăng nhập</a>
 							<a href="../auth/register.php"
-								class="button primary">Đăng ký</a>
+								class="btn btn-primary">Đăng ký</a>
 						
 					
 				</div>
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <a
 					href="../books/index.php">Sách</a> <span>/</span>
 				<span>[PLACEHOLDER: empty book.id ? 'Thêm sách mới' : 'Cập nhật sách']</span>
 			</div>
 
-			<div class="page-heading">
+			<div class="d-flex justify-content-between align-items-center gap-3 mb-4">
 				<div>
 					<div class="eyebrow">QUẢN LÝ KHO SÁCH</div>
 					<h1>[PLACEHOLDER: empty book.id ? 'Thêm sách mới' : 'Cập nhật thông tin sách']</h1>
 					<p>Bổ sung và cập nhật những trang sách mới cho thư viện.</p>
 				</div>
 				<a href="../books/index.php"
-					class="button secondary"> <i class="bi bi-arrow-left"></i> Quay
+					class="btn btn-outline-secondary"> <i class="bi bi-arrow-left"></i> Quay
 					lại kho sách
 				</a>
 			</div>
 
 			<div
 				style="display:grid;grid-template-columns:[PLACEHOLDER: not empty book.id ? '1.35fr 0.85fr' : 'minmax(0, 680px)'];gap:24px;align-items:start;">
-				<section class="panel">
+				<section class="card p-4">
 					<div class="modal-heading">
 						<span class="eyebrow">THÔNG TIN SÁCH</span>
 						<h2>[PLACEHOLDER: empty book.id ? 'Nhập thông tin sách mới' : book.title]</h2>
@@ -146,8 +146,8 @@
 
 						<div class="form-actions">
 							<a href="../books/index.php"
-								class="button secondary">Hủy</a>
-							<button type="submit" class="button primary">
+								class="btn btn-outline-secondary">Hủy</a>
+							<button type="submit" class="btn btn-primary">
 								<i class="bi bi-check-lg"></i> Lưu sách
 							</button>
 						</div>
@@ -155,7 +155,7 @@
 				</section>
 
 				<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty book.id]" -->
-					<section class="panel">
+					<section class="card p-4">
 						<div class="modal-heading">
 							<span class="eyebrow">HÌNH ẢNH MINH HỌA</span>
 							<h2>Ảnh bìa sách</h2>
@@ -197,7 +197,7 @@
 								name="file" accept="image/*" required /> <small>Định
 									dạng JPG, PNG, WEBP</small>
 							</label>
-							<button type="submit" class="button primary" style="width: 100%;">
+							<button type="submit" class="btn btn-primary" style="width: 100%;">
 								<i class="bi bi-cloud-arrow-up"></i> [PLACEHOLDER: book.hasCover ? 'Đổi ảnh bìa' : 'Tải ảnh bìa lên']
 							</button>
 						</form>
@@ -206,7 +206,7 @@
 			</div>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<div>
 				<span><i class="bi bi-book-half"></i> Thư Viện Sách</span>
 				<p>Kết nối tri thức. Nuôi dưỡng tương lai.</p>
