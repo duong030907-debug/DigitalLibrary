@@ -16,7 +16,7 @@
 	href="public/css/style.css">
 </head>
 <body>
-	<div class="app">
+	<div class="min-vh-100 d-flex flex-column">
 		<header class="header">
 			<div class="nav-container">
 				<a class="brand" href="books/index.php">Thư
@@ -30,13 +30,13 @@
 			</div>
 		</header>
 
-		<main class="main-container">
-			<div class="breadcrumb">
+		<main class="container flex-grow-1 pb-5">
+			<div class="d-flex align-items-center gap-2 text-secondary small my-4">
 				<i class="bi bi-house-door"></i> <span>/</span> <span>Lỗi
 					[PLACEHOLDER: errorStatus]</span>
 			</div>
 
-			<div class="empty-state panel"
+			<div class="d-flex flex-column align-items-center justify-content-center text-center gap-3 p-5 text-secondary card p-4"
 				style="max-width: 620px; margin: 20px auto;">
 				<i class="bi bi-exclamation-triangle" style="color: #dc7777;"></i>
 				<h3>Lỗi [PLACEHOLDER: errorStatus]</h3>
@@ -51,18 +51,18 @@
 				</p>
 				<div style="display: flex; gap: 12px; margin-top: 8px;">
 					<a href="books/index.php"
-						class="button primary"> <i class="bi bi-house-door"></i> Về
+						class="btn btn-primary"> <i class="bi bi-house-door"></i> Về
 						trang chủ
 					</a>
 					<button type="button" onclick="history.back()"
-						class="button secondary">
+						class="btn btn-outline-secondary">
 						<i class="bi bi-arrow-left"></i> Quay lại
 					</button>
 				</div>
 			</div>
 		</main>
 
-		<footer class="footer">
+		<footer class="bg-white border-top d-flex align-items-center justify-content-between gap-4 mt-auto py-4 px-4 small text-secondary">
 			<span>Thư Viện Sách · © 2026</span>
 		</footer>
 	</div>
