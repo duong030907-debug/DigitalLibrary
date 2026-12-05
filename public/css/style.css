@@ -1009,19 +1009,6 @@ a {
 .green-text {
   color: #459b75 !important;
 }
-.notice {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  background: #eef4ff;
-  color: #6382af;
-  padding: 17px 20px;
-  border: 1px solid #e1eafa;
-  border-radius: 8px;
-  margin-bottom: 25px;
-  font-size: 11px;
-  line-height: 1.7;
-}
 .documents-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1163,16 +1150,7 @@ a {
   font-size: 11px;
   color: #71819a;
 }
-.category-form input, .edit-form input, .edit-form textarea, .edit-form select, .auth-card input {
-  border: 1px solid #dfe5ee;
-  border-radius: 6px;
-  padding: 11px 13px;
-  width: 100%;
-  font-size: 12px;
-  background: #fff;
-  color: #486080;
-}
-.danger {
+.category-form input, .edit-form input, .edit-form textarea, .edit-form select, .danger {
   color: #cf7d7d;
 }
 .user-cell {
@@ -1453,15 +1431,6 @@ a {
 .auth-back:hover {
   color: var(--primary);
 }
-.auth-card {
-  width: 425px;
-  max-width: 100%;
-  background: white;
-  border: 1px solid #e3eaf5;
-  box-shadow: 0 20px 60px #1d427b08;
-  border-radius: 14px;
-  padding: 36px;
-}
 .auth-brand {
   display: flex;
   align-items: center;
@@ -1484,25 +1453,9 @@ a {
   margin: 10px 0 26px;
   line-height: 1.8;
 }
-.auth-card form {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-.auth-card form label {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 11px;
-  color: #5e7494;
-  font-weight: 500;
-}
 .auth-card input {
   font-size: 12px;
   padding: 12px 13px;
-}
-.auth-card input::placeholder {
-  color: #a5b0c0;
 }
 .auth-switch {
   border-top: 1px solid var(--border);
@@ -1708,11 +1661,6 @@ a {
   color: #8190a6;
   line-height: 1.9;
   margin: 16px 0;
-}
-.detail-content .notice {
-  font-size: 10px;
-  padding: 13px;
-  margin-bottom: 18px;
 }
 .detail-content>.stock {
   display: flex;
@@ -1944,15 +1892,6 @@ a {
   display: block;
   font-size: 27px;
   margin: 5px 0;
-}
-.admin-panel {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 20px;
-}
-.admin-panel h3 {
-  margin: 0 0 16px;
 }
 .admin-empty {
   padding: 25px;
