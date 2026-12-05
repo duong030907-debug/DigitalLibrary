@@ -54,23 +54,23 @@
 				<h1>Bắt đầu hành trình tri thức</h1>
 				<p>Tạo tài khoản mới và khám phá thư viện.</p>
 
-				<form action="../auth/register.php"
+				<form class="d-flex flex-column gap-3" action="../auth/register.php"
 					method="post">
-					<label> Họ và tên <input type="text" name="fullName"
+					<label class="d-flex flex-column gap-2 form-label"> Họ và tên <input class="form-control" type="text" name="fullName"
 						required placeholder="Nguyễn Văn A" autocomplete="name" />
-					</label> <label> Tên đăng nhập <input type="text" name="username"
+					</label> <label class="d-flex flex-column gap-2 form-label"> Tên đăng nhập <input class="form-control" type="text" name="username"
 						required minlength="3" maxlength="50"
 						placeholder="Nhập tên đăng nhập (tối thiểu 3 ký tự)"
 						autocomplete="username" />
-					</label> <label> Email <input type="email" name="email"
+					</label> <label class="d-flex flex-column gap-2 form-label"> Email <input class="form-control" type="email" name="email"
 						placeholder="you@example.com" autocomplete="email" />
-					</label> <label> Mật khẩu <input type="password" name="password"
+					</label> <label class="d-flex flex-column gap-2 form-label"> Mật khẩu <input class="form-control" type="password" name="password"
 						required minlength="6"
 						placeholder="Nhập mật khẩu (tối thiểu 6 ký tự)"
 						autocomplete="new-password" />
 					</label>
 
-					<button class="btn btn-primary" type="submit">
+					<button class="btn btn-primary w-100 py-2" type="submit">
 						Đăng ký <i class="bi bi-arrow-right"></i>
 					</button>
 				</form>
