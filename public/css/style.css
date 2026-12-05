@@ -1,20 +1,12 @@
 :root {
   color-scheme: light;
-  font-family: 'Be Vietnam Pro', sans-serif;
-  color: #25334b;
-  background: #f7f9fc;
-  font-synthesis: none;
-  font-size: 14px;
+  --bs-body-font-family: 'Be Vietnam Pro', sans-serif;
+  --bs-body-color: #25334b;
+  --bs-body-bg: #f7f9fc;
   --primary: #2563eb;
   --border: #e7ebf2;
   --muted: #8690a2;
   --navy: #182d51;
-}
-body {
-  margin: 0;
-  font-family: 'Be Vietnam Pro', sans-serif;
-  color: #25334b;
-  background: #f7f9fc;
 }
 button, a {
   transition: background .18s, color .18s, box-shadow .18s, transform .18s;
