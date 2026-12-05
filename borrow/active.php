@@ -134,7 +134,7 @@
 										class="small-cover-img" alt="[PLACEHOLDER: fn:escapeXml(r.book.title)]" />
 								
 								<!-- PLACEHOLDER: otherwise -->
-									<div class="book-cover [PLACEHOLDER: coverStyle] small-cover">
+									<div class="book-cover [PLACEHOLDER: coverStyle] small-cover bg-primary-subtle text-primary">
 										<div class="cover-art"></div>
 										<div class="cover-top">
 											[PLACEHOLDER: r.book.author]
