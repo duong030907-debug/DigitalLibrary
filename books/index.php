@@ -1,4 +1,16 @@
+<?php
+require_once '../app/config/database.php';
+spl_autoload_register(function ($className) {
+    require_once "../app/models/$className.php";
+});
 
+// Connect to database
+$connection = new mysqli(DB_HOST, DB_USER, DB_PASSWORD, DB_NAME);
+
+$bookModel = new Book();
+
+$books = $bookModel->all();
+?>
 
 
 
