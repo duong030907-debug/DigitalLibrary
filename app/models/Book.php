@@ -1,6 +1,6 @@
 <?php
 require_once 'Model.php';
-class Books extends Model
+class Book extends Model
 {
        protected $table = 'books';
 }
