@@ -199,171 +199,175 @@ $books = $bookModel->all();
 			</div>
 
 			<!-- Danh sách sách -->
-			<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty books]" -->
-				<div class="books-grid" id="booksGrid">
-					<!-- PLACEHOLDER: forEachvar="book" items="[PLACEHOLDER: books]" varStatus="st" -->
-						
-						<!-- PLACEHOLDER: choose -->
-							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 0]" -->
-								
-							
-							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 1]" -->
-								
-							
-							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 2]" -->
-								
-							
-							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 3]" -->
-								
-							
-							<!-- PLACEHOLDER: whentest="[PLACEHOLDER: themeMod == 4]" -->
-								
-							
-							<!-- PLACEHOLDER: otherwise -->
-								
-							
-						
-						
+			<?php
+// Expected variables before rendering:
+// $books (array of book arrays/records), $currentUser (array|null), $borrowedBookIds (array of book IDs, optional)
+$borrowedBookIds = $borrowedBookIds ?? [];
+$coverStyles = ['cover-theme-0', 'cover-theme-1', 'cover-theme-2', 'cover-theme-3', 'cover-theme-4'];
+$canManage = !empty($currentUser) && in_array(strtoupper($currentUser['role'] ?? ''), ['ADMIN', 'LIBRARIAN'], true);
+?>
+<?php if (is_array($books)): ?>
+	<div class="books-grid" id="booksGrid">
+		<?php foreach ($books as $st => $book): ?>
+			<?php
+			$bookId = (int) ($book['id'] ?? 0);
+			$title = (string) ($book['title'] ?? '');
+			$author = (string) ($book['author'] ?? '');
+			$category = trim((string) ($book['category'] ?? ''));
+			$publisher = trim((string) ($book['publisher'] ?? ''));
+			$description = trim((string) ($book['description'] ?? ''));
+			$imagePath = trim((string) ($book['image_path'] ?? $book['imagePath'] ?? ''));
+			$publishYear = $book['publish_year'] ?? $book['publishYear'] ?? null;
+			$totalCopies = (int) ($book['total_copies'] ?? $book['totalCopies'] ?? 1);
+			$availableCopies = (int) ($book['available_copies'] ?? $book['availableCopies'] ?? 0);
+			$hasCover = !empty($book['has_cover']) || !empty($book['hasCover']) || !empty($book['cover_image']) || !empty($book['coverImage']);
+			$hasImage = $hasCover || $imagePath !== '';
+			$isBorrowed = in_array($bookId, $borrowedBookIds, true) || !empty($book['is_borrowed']) || !empty($book['isBorrowed']);
 
-						<article class="book-card" data-id="[PLACEHOLDER: book.id]"
-							data-title="[PLACEHOLDER: fn:escapeXml(book.title)]"
-							data-author="[PLACEHOLDER: fn:escapeXml(book.author)]"
-							data-category="[PLACEHOLDER: fn:escapeXml(empty book.category ? 'Thư viện' : book.category)]"
-							data-publisher="[PLACEHOLDER: fn:escapeXml(empty book.publisher ? 'TỦ SÁCH TRI THỨC' : book.publisher)]"
-							data-year="[PLACEHOLDER: fn:escapeXml(book.publishYear)]"
-							data-description="[PLACEHOLDER: fn:escapeXml(empty book.description ? 'Chưa có mô tả cho cuốn sách này.' : book.description)]"
-							data-available="[PLACEHOLDER: book.availableCopies]"
-							data-total="[PLACEHOLDER: book.totalCopies]" data-hascover="[PLACEHOLDER: book.hasCover]" data-hasimage="[PLACEHOLDER: book.hasImage]" data-imagepath="[PLACEHOLDER: fn:escapeXml(book.imagePath)]"
-							data-coverstyle="[PLACEHOLDER: coverStyle]" data-borrowed="[PLACEHOLDER: isBorrowed]">
+			$themeMod = $st % 5;
+			$coverStyle = $coverStyles[$themeMod] ?? 'cover-theme-0';
+			$genreIndex = $st % 4;
 
-							<button type="button" class="cover-button"
-								onclick="openBookDetail(this.closest('.book-card'))"
-								aria-label="Xem [PLACEHOLDER: fn:escapeXml(book.title)]">
-								<!-- PLACEHOLDER: choose -->
-									<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.hasImage]" -->
-										<img
-											src="[PLACEHOLDER: not empty book.imagePath ? fn:escapeXml(book.imagePath) : pageContext.request.contextPath.concat('/books/').concat(book.id).concat('/cover')]"
-											class="book-cover-img bg-primary-subtle text-primary" alt="[PLACEHOLDER: fn:escapeXml(book.title)]" />
-									
-									<!-- PLACEHOLDER: otherwise -->
-										<div class="book-cover [PLACEHOLDER: coverStyle] bg-primary-subtle text-primary">
-											<div class="cover-art"></div>
-											<div class="cover-top">
-												[PLACEHOLDER: book.author]
-											</div>
-											<div class="cover-title">
-												[PLACEHOLDER: book.title]
-											</div>
-											<div class="cover-subtitle">
-												[PLACEHOLDER: empty book.category ? 'THƯ VIỆN SÁCH' : book.category]
-											</div>
-											<div class="cover-publisher">
-												[PLACEHOLDER: empty book.publisher ? 'TỦ SÁCH TRI THỨC' : book.publisher]
-											</div>
-										</div>
-									
-								
-								<span class="cover-preview"> <i class="bi bi-eye"></i>
-									Xem chi tiết
-								</span>
-								<!-- PLACEHOLDER: iftest="[PLACEHOLDER: book.availableCopies <= 0]" -->
-									<span class="cover-unavailable">Tạm hết bản</span>
-								
-							</button>
+			$displayCategory = $category !== '' ? $category : 'Thư viện';
+			$displayGenre = $category !== '' ? $category : 'Sách chung';
+			$displayPublisher = $publisher !== '' ? $publisher : 'TỦ SÁCH TRI THỨC';
+			$displayDescription = $description !== '' ? $description : 'Chưa có mô tả cho cuốn sách này.';
+			$displayCardDescription = $description !== '' ? $description : 'Khám phá nội dung cuốn sách tại thư viện.';
+			$coverSrc = $imagePath !== '' ? $imagePath : "/books/{$bookId}/cover";
+			?>
+			<article class="book-card"
+				data-id="<?= htmlspecialchars((string) $bookId, ENT_QUOTES, 'UTF-8') ?>"
+				data-title="<?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?>"
+				data-author="<?= htmlspecialchars($author, ENT_QUOTES, 'UTF-8') ?>"
+				data-category="<?= htmlspecialchars($displayCategory, ENT_QUOTES, 'UTF-8') ?>"
+				data-publisher="<?= htmlspecialchars($displayPublisher, ENT_QUOTES, 'UTF-8') ?>"
+				data-year="<?= htmlspecialchars((string) ($publishYear ?? ''), ENT_QUOTES, 'UTF-8') ?>"
+				data-description="<?= htmlspecialchars($displayDescription, ENT_QUOTES, 'UTF-8') ?>"
+				data-available="<?= htmlspecialchars((string) $availableCopies, ENT_QUOTES, 'UTF-8') ?>"
+				data-total="<?= htmlspecialchars((string) $totalCopies, ENT_QUOTES, 'UTF-8') ?>"
+				data-hascover="<?= $hasCover ? 'true' : 'false' ?>"
+				data-hasimage="<?= $hasImage ? 'true' : 'false' ?>"
+				data-imagepath="<?= htmlspecialchars($imagePath, ENT_QUOTES, 'UTF-8') ?>"
+				data-coverstyle="<?= htmlspecialchars($coverStyle, ENT_QUOTES, 'UTF-8') ?>"
+				data-borrowed="<?= $isBorrowed ? 'true' : 'false' ?>">
 
-							<div class="book-content">
-								<div class="book-meta">
-									<span class="genre-tag genre-[PLACEHOLDER: st.index % 4]"> [PLACEHOLDER: empty book.category ? 'Sách chung' : book.category]
-									</span>
-									<div style="display: flex; align-items: center; gap: 2px;">
-										<!-- PLACEHOLDER: iftest="[PLACEHOLDER: book.hasCover]" -->
-											<a
-												href="[PLACEHOLDER: pageContext.request.contextPath]/books/[PLACEHOLDER: book.id]/cover?download=true"
-												class="icon-button" title="Tải ảnh bìa"> <i
-												class="bi bi-image"></i>
-											</a>
-										
-										<!-- PLACEHOLDER: iftest="[PLACEHOLDER: sessionScope.currentUser != null and sessionScope.currentUser.canManage()]" -->
-											<a
-												href="form.php?id=[PLACEHOLDER: book.id]"
-												class="icon-button" title="Chỉnh sửa sách"> <i
-												class="bi bi-pencil"></i>
-											</a>
-											<form
-												action="[PLACEHOLDER: pageContext.request.contextPath]/books/delete/[PLACEHOLDER: book.id]"
-												method="post" style="display: inline;"
-												onsubmit="return confirm('Xác nhận xóa cuốn sách này?')">
-												<button type="submit" class="icon-button danger"
-													title="Xóa sách">
-													<i class="bi bi-trash3"></i>
-												</button>
-											</form>
-										
-									</div>
-								</div>
-
-								<button type="button" class="title-button"
-									onclick="openBookDetail(this.closest('.book-card'))">
-									<h2>
-										[PLACEHOLDER: book.title]
-									</h2>
-								</button>
-
-								<p class="author">
-									<i class="bi bi-person"></i>
-									[PLACEHOLDER: book.author]
-									<!-- PLACEHOLDER: iftest="[PLACEHOLDER: not empty book.publishYear]" -->
-										<span>&middot; [PLACEHOLDER: book.publishYear]</span>
-									
-								</p>
-
-								<p class="book-description">
-									[PLACEHOLDER: empty book.description ? 'Khám phá nội dung cuốn sách tại thư viện.' : book.description]
-								</p>
-
-								<div class="book-footer">
-									<span
-										class="stock [PLACEHOLDER: book.availableCopies <= 0 ? 'out-of-stock' : '']">
-										<span class="status-dot"></span> <!-- PLACEHOLDER: choose -->
-											<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.availableCopies --> 0]">Còn [PLACEHOLDER: book.availableCopies]/[PLACEHOLDER: book.totalCopies] bản
-											<!-- PLACEHOLDER: otherwise -->Hết bản
-										
-									</span>
-
-									<!-- PLACEHOLDER: choose -->
-										<!-- PLACEHOLDER: whentest="[PLACEHOLDER: isBorrowed]" -->
-											<button type="button" class="borrow-button" disabled>
-												<i class="bi bi-bookmark-check"></i> Đang mượn
-											</button>
-										
-										<!-- PLACEHOLDER: whentest="[PLACEHOLDER: book.availableCopies <= 0]" -->
-											<button type="button" class="borrow-button" disabled>
-												<i class="bi bi-bookmark-plus"></i> Hết bản
-											</button>
-										
-										<!-- PLACEHOLDER: whentest="[PLACEHOLDER: sessionScope.currentUser != null]" -->
-											<form
-												action="[PLACEHOLDER: pageContext.request.contextPath]/borrow/request"
-												method="post" style="margin: 0;">
-												<input type="hidden" name="bookId" value="[PLACEHOLDER: book.id]" />
-												<button type="submit" class="borrow-button">
-													<i class="bi bi-bookmark-plus"></i> Mượn sách
-												</button>
-											</form>
-										
-										<!-- PLACEHOLDER: otherwise -->
-											<a href="../auth/login.php"
-												class="borrow-button"> <i class="bi bi-bookmark-plus"></i>
-												Mượn sách
-											</a>
-										
-									
-								</div>
+				<button type="button" class="cover-button"
+					onclick="openBookDetail(this.closest('.book-card'))"
+					aria-label="Xem <?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?>">
+					<?php if ($hasImage): ?>
+						<img
+							src="../public/images<?= htmlspecialchars($coverSrc, ENT_QUOTES, 'UTF-8') ?>"
+							class="book-cover-img bg-primary-subtle text-primary"
+							alt="<?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?>" />
+					<?php else: ?>
+						<div class="book-cover <?= htmlspecialchars($coverStyle, ENT_QUOTES, 'UTF-8') ?> bg-primary-subtle text-primary">
+							<div class="cover-art"></div>
+							<div class="cover-top">
+								<?= htmlspecialchars($author, ENT_QUOTES, 'UTF-8') ?>
 							</div>
-						</article>
-					
-				</div>
+							<div class="cover-title">
+								<?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?>
+							</div>
+							<div class="cover-subtitle">
+								<?= htmlspecialchars($displayCategory, ENT_QUOTES, 'UTF-8') ?>
+							</div>
+							<div class="cover-publisher">
+								<?= htmlspecialchars($displayPublisher, ENT_QUOTES, 'UTF-8') ?>
+							</div>
+						</div>
+					<?php endif; ?>
 
+					<span class="cover-preview">
+						<i class="bi bi-eye"></i> Xem chi tiết
+					</span>
+
+					<?php if ($availableCopies <= 0): ?>
+						<span class="cover-unavailable">Tạm hết bản</span>
+					<?php endif; ?>
+				</button>
+
+				<div class="book-content">
+					<div class="book-meta">
+						<span class="genre-tag genre-<?= $genreIndex ?>">
+							<?= htmlspecialchars($displayGenre, ENT_QUOTES, 'UTF-8') ?>
+						</span>
+						<div style="display: flex; align-items: center; gap: 2px;">
+							<?php if ($hasCover): ?>
+								<a href="/books/<?= $bookId ?>/cover?download=true"
+									class="icon-button" title="Tải ảnh bìa">
+									<i class="bi bi-image"></i>
+								</a>
+							<?php endif; ?>
+
+							<?php if ($canManage): ?>
+								<a href="form.php?id=<?= $bookId ?>"
+									class="icon-button" title="Chỉnh sửa sách">
+									<i class="bi bi-pencil"></i>
+								</a>
+								<form action="/books/delete/<?= $bookId ?>"
+									method="post" style="display: inline;"
+									onsubmit="return confirm('Xác nhận xóa cuốn sách này?')">
+									<button type="submit" class="icon-button danger" title="Xóa sách">
+										<i class="bi bi-trash3"></i>
+									</button>
+								</form>
+							<?php endif; ?>
+						</div>
+					</div>
+
+					<button type="button" class="title-button"
+						onclick="openBookDetail(this.closest('.book-card'))">
+						<h2><?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?></h2>
+					</button>
+
+					<p class="author">
+						<i class="bi bi-person"></i>
+						<?= htmlspecialchars($author, ENT_QUOTES, 'UTF-8') ?>
+						<?php if (!empty($publishYear)): ?>
+							<span>&middot; <?= htmlspecialchars((string) $publishYear, ENT_QUOTES, 'UTF-8') ?></span>
+						<?php endif; ?>
+					</p>
+
+					<p class="book-description">
+						<?= htmlspecialchars($displayCardDescription, ENT_QUOTES, 'UTF-8') ?>
+					</p>
+
+					<div class="book-footer">
+						<span class="stock <?= $availableCopies <= 0 ? 'out-of-stock' : '' ?>">
+							<span class="status-dot"></span>
+							<?php if ($availableCopies > 0): ?>
+								Còn <?= $availableCopies ?>/<?= $totalCopies ?> bản
+							<?php else: ?>
+								Hết bản
+							<?php endif; ?>
+						</span>
+
+						<?php if ($isBorrowed): ?>
+							<button type="button" class="borrow-button" disabled>
+								<i class="bi bi-bookmark-check"></i> Đang mượn
+							</button>
+						<?php elseif ($availableCopies <= 0): ?>
+							<button type="button" class="borrow-button" disabled>
+								<i class="bi bi-bookmark-plus"></i> Hết bản
+							</button>
+						<?php elseif (!empty($currentUser)): ?>
+							<form action="/borrow/request" method="post" style="margin: 0;">
+								<input type="hidden" name="bookId" value="<?= $bookId ?>" />
+								<button type="submit" class="borrow-button">
+									<i class="bi bi-bookmark-plus"></i> Mượn sách
+								</button>
+							</form>
+						<?php else: ?>
+							<a href="../auth/login.php" class="borrow-button">
+								<i class="bi bi-bookmark-plus"></i> Mượn sách
+							</a>
+						<?php endif; ?>
+					</div>
+				</div>
+			</article>
+		<?php endforeach; ?>
+	</div>
+<?php endif; ?>
 				<div class="catalog-end">
 					<span></span> Bạn đã xem tất cả [PLACEHOLDER: fn:length(books)] cuốn sách <span></span>
 				</div>
